@@ -59,7 +59,7 @@ It is actually superior than standard JPEG:
 
 *It failed to standarddize, it required hardware that adapted to the codec (+ backwards incompatible with JPEG)*
 
-## Wavelet transform
+## Discrete Wavelet transform
 Instead of the DCT, we use the **wavelet transform instead:**
 ![[T1 - JPEG y JPEG 2000.pdf#page=59&rect=107,159,606,222|T1 - JPEG y JPEG 2000, p.59]]
 A problem that the DFT presents that gets fixed by the wavelet transform which applies filters based on the specific frequencies - LOW PASS AND HIGH PASS
@@ -73,11 +73,15 @@ Say we want to separate flat areas from small details
 ![[T1 - JPEG y JPEG 2000.pdf#page=84&rect=17,56,708,313|T1 - JPEG y JPEG 2000, p.84]]
 Mixing all these images we can obtain the final compressed result
 ```ad-example
-LL (Low low): 
-LH (Low high):
-HL (High low):
-HH (High high): Tiny, diagonal details
+- **LL (Approximation):** Low-pass horizontally and vertically; holds smooth pixel trends and most of the image's energy.
+- **LH (Horizontal details):** Low-pass then high-pass; highlights horizontal edges.
+- **HL (Vertical details):** High-pass then low-pass; highlights vertical edges.
+- **HH (Diagonal details):** High-pass horizontally and vertically; captures diagonal edges, corners, and fine textures. 
 ```
+The reason why this applies compression is because of the *downsampling step*. The actual filtering does not remove "half" the frequencies, they're still there, but they're not fully gone until downsampling is applied. At that point, both wavelets are half the size of the original image, which is not compression yet. **Only at the end, when we have LL, LH, HL and others, we can exploit its properties to apply compression (quantization, huffman, ...)**  
+
+![[T1 - JPEG y JPEG 2000.pdf#page=59&rect=114,159,612,216|T1 - JPEG y JPEG 2000, p.59]]
+
 ### Downsampling
 After using the filters, we have too much data to handle easily. So, we keep only every second sample (imagine throwing away half of the points), which is called downsampling. This makes the data smaller and easier to work with.
 

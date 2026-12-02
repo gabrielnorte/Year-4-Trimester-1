@@ -1,0 +1,1 @@
+![[AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering.pdf#page=24&rect=28,30,711,466|AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering, p.24]]

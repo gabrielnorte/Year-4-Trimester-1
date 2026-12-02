@@ -98,9 +98,12 @@ The more humid the air
 Only for condenser microphones
 
 **Unbalanced / Assymetric connection**, phantom power needs a balanced connection
-
 *It's necessary to avoid external power getting through and affecting the PA power*
 
+```ad-important
+THIS DOESN'T MEAN THAT THE CABLE CARRIES MORE VOLTAGE THOUGH
+A mic (XLR) cable (**Mic-level audio voltage:** Usually **0.001V to 0.01V** (1 to 10 millivolts, or roughly -60 dBV to -40 dBV).)
+```
 
 # Sensitivity measures
 - Always done with 1 Pascal of pressure

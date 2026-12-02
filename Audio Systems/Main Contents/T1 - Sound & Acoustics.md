@@ -19,7 +19,7 @@ Unlike independent $dB SPL$ measures, $\Delta L$ can be added to any dB without 
 $$\color{LIGHTGREEN}dB\text{(Any type)} + \Delta L$$
 $$\color{LIGHTGREEN}dB(Type)+dB(Gain)$$
 $$\color{RED}dB+dB$$
-$$\color{RED}dB(type)+dB(same type)$$
+$$\color{RED}dB(type)+dB(same type)$$ (unless it's a $\Delta$ measure like the headroom)
 ```
 
 ```ad-info
@@ -157,8 +157,10 @@ $${\color{\MAGENTA}dBm} = 10\log_{10}\left( \frac{W}{W_{0}} \right) = 10\log_{10
 Historically, $W_0 = \frac{(0.775)^2}{600} = 10^{-3}$, this makes $dBu$ and $dBm$ equivalent electrically
 	The $600\Omega$ comes frmo standard power lines
 
+ALL OF THESE VOLTS ARE ACTUALLY IN VRMS, THUS MAKING Prms
 ---
 When the voltage doubles ($dBV$ and $dBu$ increase by $6 dB$. When the power doubles ($dBW$ and $dBm$ increase by $3dB$))
+
 ```
 
 

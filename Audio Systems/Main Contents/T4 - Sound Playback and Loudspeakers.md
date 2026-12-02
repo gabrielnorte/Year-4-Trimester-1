@@ -53,29 +53,6 @@ Since destructive interference happen, the sound will get amplified but the soun
 ## Mounting influence
 The way the speaker is mounted (not the enclosure) also affects the output
 - Free air = dipole effect (cancellation occurs due to opposite sides radiating opposite power)
-# Loudspeaker enclosure
-![[T4_Sound Playback and Loudspeakers_26-27.pdf#page=19&rect=13,8,693,456|T4_Sound Playback and Loudspeakers_26-27, p.19]]
-## Bass reflex enclosures
-![[T4 - Sound Playback and Loudspeakers-1794394304811.webp]]
-They're enclosures with a dedicated opening for specific frequencies
-![[T4 - Sound Playback and Loudspeakers-1793647351620.webp]]
-```ad-question
-What's the sense behind resonances happening on both maximum and minimum impedances?
-It would make sense for resonance to occur when impedance is at its minimum, since there's less opposition
-```
-
-## Sealed box enclosure
-Like the KRK speaker, it's just a speaker with no extra openings, just the output membranes
-
-```ad-info
-**For speakers, resonance is achieved when maximum impedance happens. Even though less current travels**
-```
-
-## Sealex box & Bass Reflex Plotted
-![[T4 - Sound Playback and Loudspeakers-1794398665405.webp]]
-**Phase**: ALWAYS CROSSES ZERO AT THE PORT RESONANCE FREQUENCY 
-- Look at shape (peaks and dips) to determine if phase corresponds to bass reflex or sealed box
-
 
 ## Passive radiators and Band Pass enclosure
 Just with the enclosure, we can obtain either radiators or band pass filters due to the enclosure shape
@@ -137,5 +114,47 @@ Parallel connections end up being less costly in terms of impedance, even with m
 	- Abusing parallel speakers might create **way too much current, which is a problem**
 
 
+# Impedance
+In the context of loudspeakers, impedance indicates how much the driver opposes the **electrical current** from the amplifier. Because the driver is an electromechanical device, the **mechanical motion** of the cone generates a reverse voltage that directly alters this electrical impedance across different frequencies.
 
- 
+```ad-tldr
+Basically, a sound wave is generated from the mechanical motion of the speaker driver, this motion is introduced by an electric current which is opposed by an electrical impedance
+```
+
+So, depending on the type of enclosure the driver's located in, the impedance curves along the frequency will change. Also note that, for all the following, **peaks and dips always come with a phase = 0 at that frequency**
+## Closed / Sealed box impedance
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=47&rect=37,22,694,447|AES_T4_Sound Playback and Loudspeakers_26-27, p.47]]
+The peak will indicate the resonant frequency of the system (not just the enclosure or the driver alone)
+
+```ad-info
+- Inductive behavior: Matches with positive slopes
+- Capacitance behavior: Matches with negative slopes
+- Resistive: "Flat" regions
+  
+The opposition of inductance and capacitance matches with the expected LC circuit (oscillations)
+```
+
+**Even with single peaks, the resonance frequency is not solely of the enclosure or the driver, it's everything at once, and we can't really separate it.**
+
+## Free air
+With free air, we can also find a single peak, though the impedance curve (matching with resonant frequency) is often lower as the resonant frequency is not bound to the enclosure bounds, thus, longer wavelengths (smaller frequencies) can resonate easier
+
+**In free air, no enclosure occurs, thus the sound resonance depends on the drivers characteristics**
+- Woofers: Low peak
+- Tweeters: High peak
+
+```ad-question
+When enclosed, does the peak move straight to the resonant frequency of the box or is it still a combination between box + driver + anything ...?
+```
+
+## Bass reflex open
+With the bass reflex, we go from 1 peak to *2 different peaks* due to the presence of a port as an additional air flow medium
+- $f_{low}$: Resonant frequency of the box ("unloaded")
+- $f_{high}$: Resonant frequency of the driver
+	These last two were in one same peak in the sealed box case
+- $f_{port}$: THE REASON WHY THIS DOESN'T CREATE A PEAK IS BECAUSE IT'S A PROPERTY OF THE ENCLOSURE. The circuit doesn't need to opposite with as much strength given that it's not a resonance generated at the driver. Resonance in the port manifested as air pressure reduces motion of the cone (which vibrates), thus creating the peak
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=50&rect=59,18,660,445|AES_T4_Sound Playback and Loudspeakers_26-27, p.50]]
+```ad-caution
+The top-left graph saying tha the middle is the resonant frequency of the box is a generalization. **It's the resonant frequency of the port, but since the box resonances are controlled through the port, they're simply labeled as box resonances**. Still, the behavior matches with the port as it reduces motion at the cone due to resonance outside the driver
+```
+

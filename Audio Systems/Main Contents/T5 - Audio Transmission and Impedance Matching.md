@@ -142,3 +142,12 @@ Usually a *48 Vdc* power supply applied to both polarities of the differential i
 A DI box (direct input or direct inject) is used to connect a high output impedance unbalanced output signal to a low-impedance, microphone level, balanced input
 **Active:** Based on a preamp (NEEDS PHANTOM)
 **Passive**: Transformer isolation
+
+---
+# Impedances
+
+```ad-important
+Impedance peaks occuring at resonant frequencies makes sense.
+When a sound is generated and it creates resonance, we find a mechanical peak. However, in response, the speaker generates **maximum electrical opposition**, that is, maximum impedance. 
+Therefore, the resonance is not a consequence of the impedance, but rather the opposite. 
+```

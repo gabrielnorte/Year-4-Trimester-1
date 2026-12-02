@@ -1,0 +1,1 @@
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=18&rect=40,18,707,435|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.18]]

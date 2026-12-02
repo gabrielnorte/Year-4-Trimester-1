@@ -1,0 +1,2 @@
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=13&rect=16,17,709,228|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.13]]
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=14&rect=17,12,716,249|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.14]]
