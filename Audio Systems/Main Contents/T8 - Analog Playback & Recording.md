@@ -118,3 +118,21 @@ Obtained with tapeheads positioned differently
 
 ## Reverb
 Spring systems that return the same signal with slight delays
+
+
+## Solutions
+### EX1 
+a) $L_{1m, 4W} = 96dB$
+b) $SWL = 107 dB$
+c) $L_{tot} = -31.87 dBV$
+d)$G = 12dB$
+e) $f = 57 Hz$
+### EX2
+a) $G_{V} = 58.09 dB$
+b) $L_{W} = -4W$
+c) $dBfs = -25.6 dBFS$
+d) $Lout = -5.32dBu$
+e) $Loss = -1.34$
+f) $dBm = 0.9dBU$
+
+
