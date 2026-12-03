@@ -56,12 +56,46 @@
             "id": "61d29d20ed409e52",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md"
+                "file": "Audio Systems/Main Contents/Questions.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Seminar 4 Deliverable"
+              "icon": "lucide-file",
+              "title": "Questions"
+            }
+          },
+          {
+            "id": "fedd163ae0fb77e4",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
+                "page": 20,
+                "left": -12,
+                "top": 535,
+                "zoom": 1.2458333333333333
+              },
+              "icon": "lucide-file-text",
+              "title": "AES T6 - Preamps and Power Amplifiers [2026-27]"
+            }
+          },
+          {
+            "id": "af649d584c3ce7e0",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/Seminars/AES S4 - Amplifiers Impedances [26-27].pdf",
+                "page": 3,
+                "left": -10,
+                "top": 253,
+                "zoom": 1.50503355704698
+              },
+              "icon": "lucide-file-text",
+              "title": "AES S4 - Amplifiers Impedances [26-27]"
             }
           },
           {
@@ -144,7 +178,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
+                    "file": "Audio Systems/Main Contents/Questions.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -324,13 +358,15 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "61d29d20ed409e52",
+  "active": "abad818d8a1d64f3",
   "lastOpenFiles": [
-    "Questions.md",
-    "Questions-1796210813511.webp",
-    "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
     "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
     "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
+    "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
+    "Audio Systems/Seminars/AES S4 - Amplifiers Impedances [26-27].pdf",
+    "Audio Systems/Media/Pasted image 20261203011047.png",
+    "Questions.md",
+    "Questions-1796210813511.webp",
     "Advanced Computer Graphics (ACG)/Main Contents/T4 - Rendering Equation.md",
     "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
     "Audio Systems/Seminars/Seminar 3.md",
@@ -350,7 +386,6 @@
     "Advanced Computer Graphics (ACG)/Media/Pasted image 20261113012125.png",
     "Audio Systems/TheoryContents/AES_T5 - Audio Transmission and Impedance Matchin.pdf",
     "Audio Systems/TheoryContents/AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering.pdf",
-    "Audio Systems/TheoryContents/AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf",
     "Audio Systems/Subcontents/Continuous and discrete EQ controls.md",
     "Audio Systems/Subcontents/Connection Setups - Balanced and Unbalanced.md",
     "Audio Systems/Subcontents/Additional Shelving EQ curves.md",
@@ -361,7 +396,6 @@
     "Audio Systems/Media/Pasted Image 20261119195554_860.png",
     "Audio Systems/Media/Pasted Image 20261119193206_761.png",
     "Audio Systems/Media/Pasted Image 20261119190935_605.png",
-    "Audio Systems/Media/Pasted Image 20261119190144_695.png",
     "Audio Systems/Main Contents/T8 - Analog Playback & Recording.md",
     "Audio Systems/Main Contents/T7  - Analog decprocessing.md",
     "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
