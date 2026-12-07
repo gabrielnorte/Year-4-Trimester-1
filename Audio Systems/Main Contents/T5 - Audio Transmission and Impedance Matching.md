@@ -38,6 +38,13 @@ The shield surrounds the inner signal
 **Shielding can have a negative impact on the cable though**, as it increases the capacitance.
 - Cables have both inductance and capacitance (around $40pF / 30 cm$)
 ![[AES_T5 - Audio Transmission and Impedance Matchin.pdf#page=19&rect=39,40,669,275|AES_T5 - Audio Transmission and Impedance Matchin, p.19]]
+```ad-important
+**Longer cable**:
+- More resistance
+- More capacitance (more high frequency cuts)
+- More inductance (usually negligible)
+```
+
 
 ```ad-info
 ![[AES_T5 - Audio Transmission and Impedance Matchin.pdf#page=17&rect=49,16,664,443|AES_T5 - Audio Transmission and Impedance Matchin, p.17]]
