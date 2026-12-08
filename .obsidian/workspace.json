@@ -44,26 +44,58 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
+                "file": "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "T6 - Preamps and power amplifiers"
+              "title": "3. Time Frequency Representations"
+            }
+          },
+          {
+            "id": "430cb72699e003e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Audio & Video Codification Systems/Subcontents/Samples and filter banks visualization.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Samples and filter banks visualization"
             }
           },
           {
             "id": "61d29d20ed409e52",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Audio Systems/Main Contents/Questions.md",
-                "mode": "source",
-                "source": false
+                "file": "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
+                "page": 2,
+                "left": -10,
+                "top": 846,
+                "zoom": 1.50503355704698
               },
-              "icon": "lucide-file",
-              "title": "Questions"
+              "icon": "lucide-file-text",
+              "title": "Exam Dec."
+            }
+          },
+          {
+            "id": "a704fdb666124cc0",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
+                "page": 19,
+                "left": -12,
+                "top": 6,
+                "zoom": 1.2458333333333333
+              },
+              "icon": "lucide-file-text",
+              "title": "2-Quantization-and -entropy-coding"
             }
           },
           {
@@ -75,7 +107,7 @@
                 "file": "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
                 "page": 20,
                 "left": -12,
-                "top": 535,
+                "top": 539,
                 "zoom": 1.2458333333333333
               },
               "icon": "lucide-file-text",
@@ -137,7 +169,7 @@
                 "file": "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/1-Introduction-to-audio-coding.pdf",
                 "page": 14,
                 "left": -16,
-                "top": 185,
+                "top": 197,
                 "zoom": 0.9346086521630409
               },
               "icon": "lucide-file-text",
@@ -145,7 +177,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       },
       {
         "id": "872383af69fbb505",
@@ -178,7 +210,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Audio Systems/Main Contents/Questions.md",
+                    "file": "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -358,52 +390,52 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "abad818d8a1d64f3",
+  "active": "4764edf3df41ada3",
   "lastOpenFiles": [
-    "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
-    "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
+    "Audio & Video Codification Systems/Subcontents/Samples and filter banks visualization.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md",
+    "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
+    "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
     "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
+    "Audio & Video Codification Systems/Subcontents/Discrete Signal Examples.md",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/3-Time-frequency-analysis-filter-banks-and-transforms.pdf",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/6-Neural-audio-compression.pdf",
+    "Audio & Video Codification Systems/Main Contents/Exam/Exam 2024.md",
+    "Audio & Video Codification Systems/Main Contents/Exam",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/1-Introduction-to-audio-coding.pdf",
+    "Audio & Video Codification Systems/Subcontents/PDF-optimized PCM.md",
+    "Audio & Video Codification Systems/Subcontents/Probability Density Functions and SNR.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
+    "Audio & Video Codification Systems/Subcontents/Bit-rate ladder.md",
+    "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
+    "Audio & Video Codification Systems/Subcontents/Uses of lossless compression.md",
+    "Audio Systems/Main Contents/Questions.md",
+    "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.pdf",
+    "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
     "Audio Systems/Seminars/AES S4 - Amplifiers Impedances [26-27].pdf",
     "Audio Systems/Media/Pasted image 20261203011047.png",
     "Questions.md",
     "Questions-1796210813511.webp",
     "Advanced Computer Graphics (ACG)/Main Contents/T4 - Rendering Equation.md",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
     "Audio Systems/Seminars/Seminar 3.md",
     "Audio Systems/Main Contents/T3 - Sound and Capturing microphones.md",
     "Audio Systems/TheoryContents/AES_T3_Sound_Capturing_and_Microphones_26-27.pdf",
     "Audio Systems/Seminars/Deliverables/Seminar 2 Deliverable.md",
-    "Advanced Computer Graphics (ACG)/Theory Contents/T4_REq_MC_Direct.pdf",
     "Advanced Computer Graphics (ACG)/Media/Angles and Solid angles.md",
-    "Advanced Computer Graphics (ACG)/Theory Contents/T6_RTE_VRE_AbsorptionOnly.pdf",
     "Advanced Computer Graphics (ACG)/Excalidraw Notes/T6 - Volume rendering.md",
-    "Advanced Computer Graphics (ACG)/Main Contents/T6 - Volume Rendering.md",
-    "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
-    "Advanced Computer Graphics (ACG)/Theory Contents/T3_RayCasting_RRT.pdf",
     "Audio Systems/Media/Pasted Image 20261201190137_379.png",
     "Audio Systems/Media/Pasted Image 20261201160620_147.png",
     "Audio Systems/Media/Pasted Image 20261201150404_170.png",
     "Advanced Computer Graphics (ACG)/Media/Pasted image 20261113012125.png",
-    "Audio Systems/TheoryContents/AES_T5 - Audio Transmission and Impedance Matchin.pdf",
-    "Audio Systems/TheoryContents/AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering.pdf",
-    "Audio Systems/Subcontents/Continuous and discrete EQ controls.md",
-    "Audio Systems/Subcontents/Connection Setups - Balanced and Unbalanced.md",
-    "Audio Systems/Subcontents/Additional Shelving EQ curves.md",
-    "Audio Systems/Subcontents/Additional Bell EQ curves.md",
-    "Audio Systems/Subcontents/AC biasing for record head.md",
-    "Audio Systems/Seminars/Seminar 4.md",
     "Audio Systems/Media/Pasted Image 20261119200542_183.png",
     "Audio Systems/Media/Pasted Image 20261119195554_860.png",
     "Audio Systems/Media/Pasted Image 20261119193206_761.png",
-    "Audio Systems/Media/Pasted Image 20261119190935_605.png",
-    "Audio Systems/Main Contents/T8 - Analog Playback & Recording.md",
-    "Audio Systems/Main Contents/T7  - Analog decprocessing.md",
-    "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
-    "Audio Systems/Labs/P6.md",
-    "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
-    "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
-    "Audio & Video Codification Systems/Main Contents/Video/Seminars/Seminar 2.md",
-    "Audio & Video Codification Systems/Main Contents/Video/Labs/Lab1.md",
-    "Advanced Computer Graphics (ACG)/Final Project/Paper Notes.md"
+    "Audio Systems/Media/Pasted Image 20261119190935_605.png"
   ]
 }

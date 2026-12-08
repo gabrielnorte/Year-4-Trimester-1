@@ -16,4 +16,5 @@ Whenever we use frequency domain we can differentiate between different bits for
 
 ![[2-Quantization-and -entropy-coding.pdf#page=9&rect=21,25,692,337|2-Quantization-and -entropy-coding, p.9]]
 	Noise won't be heard as long as it lies below the masking threshold (when NMR is small)
+	NMR should be small so that mask doesn't mask relevant frequency content
 ![[2-Quantization-and -entropy-coding.pdf#page=10&rect=13,8,690,262|2-Quantization-and -entropy-coding, p.10]]
