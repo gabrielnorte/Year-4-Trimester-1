@@ -6,7 +6,7 @@
       {
         "id": "6fa0dae91da62d16",
         "type": "tabs",
-        "dimension": 78.54571634269259,
+        "dimension": 45.563247325361864,
         "children": [
           {
             "id": "4a593c2b40f5615d",
@@ -44,26 +44,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
+                "file": "Audio Systems/Main Contents/T0.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Time Frequency Representations"
-            }
-          },
-          {
-            "id": "430cb72699e003e3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Audio & Video Codification Systems/Subcontents/Samples and filter banks visualization.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Samples and filter banks visualization"
+              "title": "T0"
             }
           },
           {
@@ -74,7 +60,7 @@
               "state": {
                 "file": "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
                 "page": 2,
-                "left": -10,
+                "left": -4,
                 "top": 846,
                 "zoom": 1.50503355704698
               },
@@ -180,9 +166,32 @@
         "currentTab": 2
       },
       {
+        "id": "f24bee571bc67598",
+        "type": "tabs",
+        "dimension": 41.095028319697924,
+        "children": [
+          {
+            "id": "1b9506d349a4e34d",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
+                "page": 3,
+                "left": -24,
+                "top": 491,
+                "zoom": 0.6260416666666666
+              },
+              "icon": "lucide-file-text",
+              "title": "AES_T0_Basic_Concepts_26-27"
+            }
+          }
+        ]
+      },
+      {
         "id": "872383af69fbb505",
         "type": "split",
-        "dimension": 21.454283657307414,
+        "dimension": 13.341724354940215,
         "children": [
           {
             "id": "9e6cfc8e89dbb21a",
@@ -210,7 +219,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
+                    "file": "Audio Systems/Main Contents/T0.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -392,11 +401,16 @@
   },
   "active": "4764edf3df41ada3",
   "lastOpenFiles": [
+    "Audio Systems/TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
+    "Audio Systems/Main Contents/T0.md",
+    "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
     "Audio & Video Codification Systems/Subcontents/Samples and filter banks visualization.md",
+    "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
+    "Untitled.md",
+    "Audio Systems/TheoryContents/AES S2 - Microphones_26-27.pdf",
     "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
     "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
     "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md",
-    "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
     "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
     "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
     "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
@@ -418,17 +432,12 @@
     "Audio Systems/Main Contents/Questions.md",
     "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.pdf",
     "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
-    "Audio Systems/Seminars/AES S4 - Amplifiers Impedances [26-27].pdf",
     "Audio Systems/Media/Pasted image 20261203011047.png",
     "Questions.md",
     "Questions-1796210813511.webp",
     "Advanced Computer Graphics (ACG)/Main Contents/T4 - Rendering Equation.md",
     "Audio Systems/Seminars/Seminar 3.md",
     "Audio Systems/Main Contents/T3 - Sound and Capturing microphones.md",
-    "Audio Systems/TheoryContents/AES_T3_Sound_Capturing_and_Microphones_26-27.pdf",
-    "Audio Systems/Seminars/Deliverables/Seminar 2 Deliverable.md",
-    "Advanced Computer Graphics (ACG)/Media/Angles and Solid angles.md",
-    "Advanced Computer Graphics (ACG)/Excalidraw Notes/T6 - Volume rendering.md",
     "Audio Systems/Media/Pasted Image 20261201190137_379.png",
     "Audio Systems/Media/Pasted Image 20261201160620_147.png",
     "Audio Systems/Media/Pasted Image 20261201150404_170.png",
