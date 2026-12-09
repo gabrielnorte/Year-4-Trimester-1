@@ -6,7 +6,7 @@
       {
         "id": "6fa0dae91da62d16",
         "type": "tabs",
-        "dimension": 45.563247325361864,
+        "dimension": 77.34424166142227,
         "children": [
           {
             "id": "4a593c2b40f5615d",
@@ -26,46 +26,14 @@
             "id": "d5ed2d929ce7b151",
             "type": "leaf",
             "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
-                "page": 49,
-                "left": -12,
-                "top": 19,
-                "zoom": 1.2458333333333333
-              },
-              "icon": "lucide-file-text",
-              "title": "AES_T4_Sound Playback and Loudspeakers_26-27"
-            }
-          },
-          {
-            "id": "4764edf3df41ada3",
-            "type": "leaf",
-            "state": {
               "type": "markdown",
               "state": {
-                "file": "Audio Systems/Main Contents/T0.md",
+                "file": "Audio & Video Codification Systems/Main Contents/Audio/5. Audio Coding Standards.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "T0"
-            }
-          },
-          {
-            "id": "61d29d20ed409e52",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
-                "page": 2,
-                "left": -4,
-                "top": 846,
-                "zoom": 1.50503355704698
-              },
-              "icon": "lucide-file-text",
-              "title": "Exam Dec."
+              "title": "5. Audio Coding Standards"
             }
           },
           {
@@ -76,8 +44,8 @@
               "state": {
                 "file": "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
                 "page": 19,
-                "left": -12,
-                "top": 6,
+                "left": -7,
+                "top": 10,
                 "zoom": 1.2458333333333333
               },
               "icon": "lucide-file-text",
@@ -163,35 +131,12 @@
             }
           }
         ],
-        "currentTab": 2
-      },
-      {
-        "id": "f24bee571bc67598",
-        "type": "tabs",
-        "dimension": 41.095028319697924,
-        "children": [
-          {
-            "id": "1b9506d349a4e34d",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio Systems/TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
-                "page": 3,
-                "left": -24,
-                "top": 491,
-                "zoom": 0.6260416666666666
-              },
-              "icon": "lucide-file-text",
-              "title": "AES_T0_Basic_Concepts_26-27"
-            }
-          }
-        ]
+        "currentTab": 1
       },
       {
         "id": "872383af69fbb505",
         "type": "split",
-        "dimension": 13.341724354940215,
+        "dimension": 22.655758338577723,
         "children": [
           {
             "id": "9e6cfc8e89dbb21a",
@@ -219,7 +164,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Audio Systems/Main Contents/T0.md",
+                    "file": "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/5-Audio-coding-standards.pdf",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -399,45 +344,86 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
+  "floating": {
+    "id": "a91dd22dcdac50a6",
+    "type": "floating",
+    "children": [
+      {
+        "id": "b7d90a9fab3aee45",
+        "type": "window",
+        "children": [
+          {
+            "id": "161b9ad23cde93b6",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "4764edf3df41ada3",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/5-Audio-coding-standards.pdf",
+                    "page": 12,
+                    "left": -236,
+                    "top": 35,
+                    "zoom": 1
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "5-Audio-coding-standards"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 2298,
+        "y": 288,
+        "width": 1229,
+        "height": 1038,
+        "maximize": true,
+        "zoom": 0
+      }
+    ]
+  },
   "active": "4764edf3df41ada3",
   "lastOpenFiles": [
-    "Audio Systems/TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
-    "Audio Systems/Main Contents/T0.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/5. Audio Coding Standards.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
+    "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
+    "Advanced Computer Graphics (ACG)/Main Contents/T5 - Indirect Illumination and Path Tracing.md",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
+    "Audio & Video Codification Systems/Subcontents/PDF-optimized PCM.md",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/5-Audio-coding-standards.pdf",
+    "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
     "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
+    "Untitled.md",
+    "Audio Systems/Main Contents/T0.md",
+    "Audio Systems/TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
     "Audio & Video Codification Systems/Subcontents/Samples and filter banks visualization.md",
     "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
-    "Untitled.md",
     "Audio Systems/TheoryContents/AES S2 - Microphones_26-27.pdf",
     "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
     "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
     "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
     "Audio & Video Codification Systems/Subcontents/Discrete Signal Examples.md",
     "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/3-Time-frequency-analysis-filter-banks-and-transforms.pdf",
     "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/6-Neural-audio-compression.pdf",
     "Audio & Video Codification Systems/Main Contents/Exam/Exam 2024.md",
     "Audio & Video Codification Systems/Main Contents/Exam",
     "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/1-Introduction-to-audio-coding.pdf",
-    "Audio & Video Codification Systems/Subcontents/PDF-optimized PCM.md",
     "Audio & Video Codification Systems/Subcontents/Probability Density Functions and SNR.md",
     "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
     "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
     "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
     "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
     "Audio & Video Codification Systems/Subcontents/Bit-rate ladder.md",
-    "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
     "Audio & Video Codification Systems/Subcontents/Uses of lossless compression.md",
     "Audio Systems/Main Contents/Questions.md",
-    "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.pdf",
     "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
     "Audio Systems/Media/Pasted image 20261203011047.png",
     "Questions.md",
     "Questions-1796210813511.webp",
     "Advanced Computer Graphics (ACG)/Main Contents/T4 - Rendering Equation.md",
-    "Audio Systems/Seminars/Seminar 3.md",
-    "Audio Systems/Main Contents/T3 - Sound and Capturing microphones.md",
     "Audio Systems/Media/Pasted Image 20261201190137_379.png",
     "Audio Systems/Media/Pasted Image 20261201160620_147.png",
     "Audio Systems/Media/Pasted Image 20261201150404_170.png",
