@@ -137,6 +137,11 @@ In the video comparing VP9 and VP8, the comparison is useless since the video wa
 ```
 
 # AV1 (Successor to VP9)
+```ad-info
+**Specifications**
+- Use 64x64 and 128x128 **SUPERBLOCKS**
+```
+
 First codec to be adopted by *Apple*
 
 Storage and traffic costs: Apple Photos stores billions of images and videos on iCloud. At AV1’s compression efficiency, that’s hundreds of petabytes of storage savings annually — real money at cloud storage scale.
@@ -146,6 +151,7 @@ AV1 was announced with the creation of the Alliance for Open Media on 1 Septembe
 
 **Google, Mozilla and Cisco** are the ones uniting their research, but largest patent belongs to GOOGLE. If any of the other companies, which are granted royalty free license to AV1 products sues google or any other, they lose their license
 - THEY'RE BENEFITING FROM STAYING IN GOOGLE, thus developing their own codec might lead to legal issues
+
 
 ## Switch frame (S-frames)
 A new interframe type that can be predicted using an already decoded reference frames from a higher resolution version of the same video to allow
@@ -201,3 +207,16 @@ Detects shots with camera cuts and applies encoding to them
 
 ![[T4 - Future in codecs (updated 2026).pptx.pdf#page=123&rect=35,68,686,307|T4 - Future in codecs (updated 2026).pptx, p.123]]
 ![[T4 - Future in codecs (updated 2026).pptx.pdf#page=124&rect=28,93,680,307|T4 - Future in codecs (updated 2026).pptx, p.124]]
+
+# AI Encoding
+It can act on many stages of the encoding pipeline
+1. Per scene bitrate **prediction**
+2. Perpectually driven optimization
+3. Super resolution at decode
+4. GPU Accelerated decoding
+5. GPU Accelerated encoding
+6. Frame interplolation
+7. Deepfakes
+
+
+Up to know, video codecs have been evolved to adapt to streaming technologies, IPTV. With this achieved, they will probably shift the focus to new devices such as VR

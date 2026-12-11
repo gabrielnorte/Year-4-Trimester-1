@@ -114,10 +114,6 @@ On reaper, using a [[#Goniometer / Vectorscope]] helps visualizing different sin
 On a multiple speaker setup, the delay $t_{2}-t_{1}$ between each sound arriving to the mic is:
 $$\Delta t=t_{2}-t_{1} = \frac{{d_{2}-d_{1}}}{c}$$
 	With $d_{i}$ as the distance from microphone to speaker $i$
-# Goniometer / Vectorscope
-- Out of phase sinewaves will form a circle
-
-![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=22&rect=111,152,604,451|AES_T1_Sound_and_Acoustics_26-27, p.22]]
 
 # Comb filter
 Slightly delaying the same signal we can essentially filter the signal due to phase cancellations
@@ -131,9 +127,13 @@ THIS IS THE SAME AS A FLANGER, IT DELAYS THE SIGNAL IN A SWEEPING WAY TO OBTAIN 
 **Phaser**: Changes phase
 ```
 ## Hass, Franssen and cocktail party effect
+Delay effects include:
 **Comb filtering**: When the delay is between 10 ms and 50 ms
+- Creates cuts in frequency and periodic beats, often used for autocorrelation purposes
 **Hass effect**: Threshold of eco, signals delayed by >50ms create echo effect
-**Franssen effect**
+
+Other effects:
+**Franssen effect**: Wrong sound localization 
 **Cocktail effect**: Spatial and spectral filtering allow intelligibility in noisy environments
 
 ```ad-tldr
@@ -142,22 +142,76 @@ Even though delaying the signal just a bit can be considered echo, some of these
 With a delay of $50 ms = 0.05 s$ (which would be cancelling all frequencies with double the frequency $f = \frac{1}{0.05} = 20 Hz$, that is, $40 Hz$), which is already unhearable. Thus, past this delay, all the frequencies that get cancelled will be below 40 Hz, so instead of a cancellation, comb filtering effect, we would get a Hass effect
 ```
 
-# Adding Levels
-![[AES_T0_Basic_Concepts_26-27.pdf#page=8&rect=26,21,706,437|AES_T0_Basic_Concepts_26-27, p.8]]
-The reason why simple addition doesn't work for coherent sources is due to the **log scale**
-- Doubling will result  
-# Absorbption, reflection, refraction and diffraction
-For diffraction, some microphones count with a structure that doesn't let specific frequencies past
+# ElectroAcoustic duality
+![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=16&rect=9,16,702,456|AES_T1_Sound_and_Acoustics_26-27, p.16]]
+
+Distinguish 4 levels (though mic and instrument are often classified as **low level**):
+- **Mic level:** Mic and XLR connection ($\color{YELLOW} \mu V$)
+	- dBSPL
+- **Inst level**: Just input gain ($\color{YELLOW}mV$)
+	- dbu / dbV
+- **Line level**: Entire mixing process until output ($\color{yellow}mV-V$)
+	- dBu / dBV
+- **Power level**: From output to amp (possibly power amplifier before) ($\color{YELLOW}V$)
+	- dBSPL
+
+```ad-danger
+**Phantom power acts at the line level**
+- IT'S AN ADDITIONAL DC CURRENT, BUT IT DOESN'T CHANGE THE SIGNAL VOLTAGE, therefore, the $V$ labels are not affected since the signal is still the same, just another V has been added
+```
+
+# Crest factor / Peak RMS
+$$V_{rms} = \frac{V_{peak}}{\sqrt{ 2 }}$$
+	$V_{peak}$: NOT Peak to peak voltage
+
+$$\text{Crest factor} = \frac{V_{p}}{V_{rms}}$$
+
+The factor $\sqrt{ 2 }$ applies for sinusoids, other waves use different values
+```ad-info
+Usually, all measures, even if not specified will be $V_{rms}$
+```
+
+# Phase relationship
+![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=21&rect=2,283,641,443|AES_T1_Sound_and_Acoustics_26-27, p.21]]
+
+# Goniometer / Vectorscope
+- Out of phase sinewaves will form a circle
+![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=22&rect=111,152,604,451|AES_T1_Sound_and_Acoustics_26-27, p.22]]
+Just note, for a stereo signal, often displayed as a vertical mess, while the reversed phase is distributed more horizontally
+# Absorption, reflection, refraction and diffraction
+**Absorption:** Energy dissipation due to transduction (from kinetic to calirific)
+**Reflection:** Phenomena by which a wave gets redirected in the same medium
+**Refraction**: Change of direction in a wave induced by a change in medium 
+**Diffraction**: How a wave propagates spherically through a medium and how it reacts to obstacles
+
+For diffraction, some microphones count with a structure that doesn't let specific frequencies past.
 
 # Spatial treatments
+Usually using a box in box model (containing the room in another box)
+
+```ad-info
+Acoustic isolation aims to minimize the emission and inmission of soud in a room
+```
+
+There are many design philosophies:
+- LEDE: Live end, dead end (Single reflection at the back from audio at the front)
+- RFZ: Reflection free zone
+- Non-environment
+- ESS (Early sound scattering)
 ## Room modes
 Depending on the room size and dimensions, reflections are prone to occur in many different manners. That means, **we can find an infinite amount of frequencies whose wavelength match the dimensions of the room** - STATIONARY WAVELENGTH
 - High pressure close to the walls
 
 ## Acoustic materials
-- Perforated panels
-- Helmholtz resonators
-- Absorbers
+
+- **Absorbers - Porous Materials**
+Good at reducing **high frequency** (primarily), as kinetic energy is transduced into calorific energy
+- **Membrane resonators**:
+Good at reducing **low frequencies**
+- **Helmhotz resonator**:
+Based on mass-spring model, active method to reduce cancellations around the resonant frequency
+- **Perforated panels**
+Mixed frequency cancellation, usually mids
 
 
 ## [QUIZ](https://docs.google.com/forms/d/e/1FAIpQLSciYVTAJnJEQrUc__rKA5IxUJ14__S9i5IvTATJSciTMJcFgw/viewform)

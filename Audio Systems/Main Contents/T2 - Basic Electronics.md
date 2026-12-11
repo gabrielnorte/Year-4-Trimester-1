@@ -9,14 +9,16 @@ While mathematically we consider **instantaneous current $i(t)$**, current is us
 ```
 
 - > Current, faster charge flow
-- Smaller cable cross section, faster the wire flow rate
-- < Density, higher the speed
+- < cable cross section, faster charge flow
+- < Density, faster charge flow
+
+With a given current, the speed of charges must adapt to the density and cable conditions
 
 ## Types of current
 - **Alternating current AC**: Current that fluctuates in a sinewave (depends on power lies frequencies)
 	- Can be used along transformers and capacitors
 - **Direct current DC**: Constant current
-	- DC can't be used on transformers as these require alternating power for induction
+	- DC can't be used on transformers or capacitors as these require alternating power for induction
 
 *Both can coexist in one same wire without issues*
 
@@ -25,10 +27,11 @@ See [[Electric Current vs Electro Magnetic Potential]]
 # Main Components in Electronics
 **Passive elements:** Can only receive energy, which it can either dissipate or absorb. Their controlling function is linear.
 - Resistor
-- Capacitor
+- Capacitor (absorbs and releases, **but can't create new energy**)
 - Inductor
 - Transformer
 - Diode
+
 **Active elements**: Supply energy to a circuit, and hence has the ability to electrically control the flow of charge. Their controlling function is nonlinear.
 	(Need energy to function properly, like some microphones. *Their usability is not only limited to consumption, but using that energy for something, enabled by the input current*)
 - Vacuum tube
@@ -65,12 +68,12 @@ $$\tau = RC = \frac{1}{2\pi f_c}$$
 
 ## Inductors
 *Due to the flow of electric charges, a proportional magnetic field appears and opposes the change of electric current in the circuit*
-- When the battery is turned on, the inductor opposes the rapid change. Due to this, current changes slowly and the opposing magnetic force reduces (fade in current)
-- When the battery is turned off, the inductor opposes the rapid change by adding more. Thus current changes more slowly and reduces slowly (fade out current)
+- When the battery is turned on, the inductor opposes the rapid change. Due to this, current changes slowly and the opposing magnetic force reduces (**fade in** current)
+- When the battery is turned off, the inductor opposes the rapid change by adding more. Thus current changes more slowly and reduces slowly (**fade out** current)
 [Simulation](https://www.falstad.com/circuit/circuitjs.html)
 
 
-- Measured in $H$, **inductance** is $L = \frac{B}{A}$
+- Measured in $H$, **inductance** is $L = \frac{B (webers)}{A (amp)}$
 - $\tau$ indicates the speed of response of the device (how fast it reacts to current change), and $\tau = \frac{L}{R}$
 ![[AES T2 - Basic Electronics.pdf#page=21&rect=23,27,710,297|AES T2 - Basic Electronics, p.21]]
 
@@ -83,8 +86,17 @@ Thus, the curves correspond to the circuits current fading in or out and the mag
 An **LC** circuit will present oscillatory behavior:
 - Capacitor releases charges, current suddenly increases so gets slowed down by inductor. Once current fully passes, it gets stored and released from the other side of the capacitor, and the suddent release is also faded by the inductor
 ```
+
+# Voltage Divider 
+Given a voltage divider circuit, we can compute a voltage between resistors as
+$$\frac{V_{in}·R_{2}}{R_{1}+R_{2}}$$
+
+This comes from Ohm's law, **equating expressions given that they all share $I$ the same intensity (parallel connections removed)**
+
 # Induction
 Refers to how an electric current can be induced in any conductor when there's a change in the magnetic flux and viceversa. It also occurs when the conductor changes with respect to a constant magnetic flux
+
+Basically, when a conductor crosses a magnetic field from another conductor, **electrical current is induced**
 
 ```ad-example
 ### Transformer
@@ -96,28 +108,39 @@ Energy is induced between the primary and secondary coils (separated, induction 
 
 Power ratio is then determined between the **number of wires in each coil**, which affects the **voltage, resistance and current ratio**
 ![[AES T2 - Basic Electronics.pdf#page=28&rect=23,39,712,447|AES T2 - Basic Electronics, p.28]]
+	From the expression, $V_s = \frac{V_p·I_p}{I_s} = \frac{I_p}{I_s}V_p$
+	Thus $$\frac{I_p}{I_s} = \frac{N_s}{N_p}$$
+This makes sense, **the more coils in the secondary one, the more voltage on the secondary**
 ```
-# AC Signal
+
+# AC Signal delays
+$$V_{0}\sin(wt+\phi)$$
+- Phase $\phi$ introduced in the presence of impedance components
+
+$$\boxed{\text{{\color{LIGHTGREEN}Resistor}: V and I in phase} \quad {\color{Yellow}Capacitor}: \text{V and I delayed by } \frac{\pi}{2} \quad {\color{SKYBLUE}Inductor}: \text{V and I anticipated by } \frac{\pi}{2}}$$
 ## Impedance $Z$
 $$Z = R+jX_{t}$$
 $$|Z| = \sqrt{ R²+X_{t}^2 }$$
 - $R$: Sum of resistors in the circuit
 - $X_{t}$: Reactance of the circuit (equivalent to the sum of inductance $X_{I}$ and capacitance $X_{C}$)
-![[AES T2 - Basic Electronics.pdf#page=32&rect=30,29,678,443|AES T2 - Basic Electronics, p.32]]
 
 ```ad-info
-### Reactance
-Reactance is the equivalent sum of inductors and capacitors in series or parallel.
-- Series: Inductors sum as resistances / Capacitors sum as in parallel
-- Parallel: Inductors sum as resistances / Capacitors sum as in series
+Resistance is the special case when $\phi = 0$ and reactance when $\phi = \pm 90$
+
+**This is why in [[T4 - Sound Playback and Loudspeakers]]**, the phase crossing zero matches with a peak in impedance, **corresponding purely to the resistance**
 ```
 
+![[AES T2 - Basic Electronics.pdf#page=32&rect=30,29,678,443|AES T2 - Basic Electronics, p.32]]
 # Passive Filters
 The filter order is defined by the amount of *reactive* (L or C) elements. And the slope is:
 - 1st order: 6dB / oct
 - 2nd order: 12 dB / oct
 - ...
 *Quality factor (Q) defines the bandwidth of the filter and is expressed as the ratio between the reactance and the resistance of the filter*
+
+```ad-important
+Even with multiple $C$ or $L$, we count each individually for the order. Thus, a circuit with 4 capacitors has order 4
+```
 
 ```ad-info
 For any filter, the cutoff starts once it goes down -3dB from the normal pass 
