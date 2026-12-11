@@ -6,181 +6,58 @@
       {
         "id": "6fa0dae91da62d16",
         "type": "tabs",
-        "dimension": 77.34424166142227,
+        "dimension": 83.82630585273756,
         "children": [
           {
-            "id": "4a593c2b40f5615d",
+            "id": "a555b94068194e33",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Advanced Computer Graphics (ACG)/Main Contents/T5 - Indirect Illumination and Path Tracing.md",
+                "file": "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "T5 - Indirect Illumination and Path Tracing"
-            }
-          },
-          {
-            "id": "d5ed2d929ce7b151",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Audio & Video Codification Systems/Main Contents/Audio/6. Neural Audio Compression.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "6. Neural Audio Compression"
-            }
-          },
-          {
-            "id": "e9cad79ed5710232",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "T1 - JPEG and JPEG 2000"
+              "title": "T4 - Future in codecs"
             }
           },
           {
             "id": "856df7fcf81f68d8",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "T1 - JPEG and JPEG 2000"
-            }
-          },
-          {
-            "id": "d2a017f69be54b46",
-            "type": "leaf",
-            "state": {
               "type": "pdf",
               "state": {
-                "file": "Audio & Video Codification Systems/Theory Notes/T2 - MPEG y MPEG2.pptx.pdf",
-                "page": 50,
-                "left": -12,
-                "top": 119,
-                "zoom": 1.2260416666666667
+                "file": "Audio Systems/TheoryContents/AES_T1_Sound_and_Acoustics_26-27.pdf",
+                "page": 13,
+                "left": -11,
+                "top": 548,
+                "zoom": 1.3333333333333333
               },
               "icon": "lucide-file-text",
-              "title": "T2 - MPEG y MPEG2.pptx"
+              "title": "AES_T1_Sound_and_Acoustics_26-27"
             }
           },
           {
-            "id": "a704fdb666124cc0",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
-                "page": 19,
-                "left": -7,
-                "top": 10,
-                "zoom": 1.2458333333333333
-              },
-              "icon": "lucide-file-text",
-              "title": "2-Quantization-and -entropy-coding"
-            }
-          },
-          {
-            "id": "fedd163ae0fb77e4",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
-                "page": 20,
-                "left": -12,
-                "top": 539,
-                "zoom": 1.2458333333333333
-              },
-              "icon": "lucide-file-text",
-              "title": "AES T6 - Preamps and Power Amplifiers [2026-27]"
-            }
-          },
-          {
-            "id": "af649d584c3ce7e0",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio Systems/Seminars/AES S4 - Amplifiers Impedances [26-27].pdf",
-                "page": 3,
-                "left": -10,
-                "top": 253,
-                "zoom": 1.50503355704698
-              },
-              "icon": "lucide-file-text",
-              "title": "AES S4 - Amplifiers Impedances [26-27]"
-            }
-          },
-          {
-            "id": "c41c51d6050f5a8a",
+            "id": "75ccb0e40fec05e1",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Questions.md",
+                "file": "Audio Systems/Main Contents/T0.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Questions"
-            }
-          },
-          {
-            "id": "f617f3e62a9430dd",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
-                "page": 45,
-                "left": -12,
-                "top": 538,
-                "zoom": 1.2458333333333333
-              },
-              "icon": "lucide-file-text",
-              "title": "AES T6 - Preamps and Power Amplifiers [2026-27]"
-            }
-          },
-          {
-            "id": "7e44bc10182205c3",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/1-Introduction-to-audio-coding.pdf",
-                "page": 14,
-                "left": -16,
-                "top": 197,
-                "zoom": 0.9346086521630409
-              },
-              "icon": "lucide-file-text",
-              "title": "1-Introduction-to-audio-coding"
+              "title": "T0"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       },
       {
         "id": "872383af69fbb505",
         "type": "split",
-        "dimension": 22.655758338577723,
+        "dimension": 16.17369414726243,
         "children": [
           {
             "id": "9e6cfc8e89dbb21a",
@@ -208,7 +85,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
+                    "file": "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -388,86 +265,45 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "floating": {
-    "id": "4f2c8b62748a2698",
-    "type": "floating",
-    "children": [
-      {
-        "id": "75c945ccfb34e215",
-        "type": "window",
-        "children": [
-          {
-            "id": "28ffb5794f3b8952",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "becb9ed11582d712",
-                "type": "leaf",
-                "state": {
-                  "type": "pdf",
-                  "state": {
-                    "file": "Audio & Video Codification Systems/Theory Notes/T1 - JPEG y JPEG 2000.pdf",
-                    "page": 65,
-                    "left": -190,
-                    "top": 382,
-                    "zoom": 1.3
-                  },
-                  "icon": "lucide-file-text",
-                  "title": "T1 - JPEG y JPEG 2000"
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 2110,
-        "y": 303,
-        "width": 600,
-        "height": 600,
-        "maximize": true,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "856df7fcf81f68d8",
+  "active": "a555b94068194e33",
   "lastOpenFiles": [
-    "Audio & Video Codification Systems/Theory Notes/T1 - JPEG y JPEG 2000.pdf",
-    "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
-    "Audio & Video Codification Systems/Theory Notes/T2 - MPEG y MPEG2.pptx.pdf",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/5-Audio-coding-standards.pdf",
+    "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
     "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
+    "Audio Systems/TheoryContents/AES_T1_Sound_and_Acoustics_26-27.pdf",
+    "Audio Systems/Main Contents/T0.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
+    "Audio Systems/Main Contents/T1 - Sound & Acoustics.md",
+    "Audio Systems/Main Contents/Questions.md",
+    "Audio Systems/Subcontents/Spherical vs Cylindrical Radiation.md",
+    "Audio Systems/TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
+    "Audio Systems/Exams",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
+    "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
+    "Audio Systems/Seminars/AES S4 - Amplifiers Impedances [26-27].pdf",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/1-Introduction-to-audio-coding.pdf",
+    "Audio & Video Codification Systems/Theory Notes/T2 - MPEG y MPEG2.pptx.pdf",
+    "Audio & Video Codification Systems/Theory Notes/T1 - JPEG y JPEG 2000.pdf",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/5-Audio-coding-standards.pdf",
     "Untitled.md",
     "Audio & Video Codification Systems/Media/6. Neural Audio Compression-1796860164164.webp",
     "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
     "Audio & Video Codification Systems/Main Contents/Audio/6. Neural Audio Compression.md",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/6-Neural-audio-compression.pdf",
     "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
     "Audio & Video Codification Systems/Main Contents/Audio/5. Audio Coding Standards.md",
-    "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
     "Advanced Computer Graphics (ACG)/Main Contents/T5 - Indirect Illumination and Path Tracing.md",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/2-Quantization-and -entropy-coding.pdf",
     "Audio & Video Codification Systems/Subcontents/PDF-optimized PCM.md",
-    "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
-    "Audio Systems/Main Contents/T0.md",
-    "Audio Systems/TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
     "Audio & Video Codification Systems/Subcontents/Samples and filter banks visualization.md",
     "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
-    "Audio Systems/TheoryContents/AES S2 - Microphones_26-27.pdf",
     "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
     "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md",
     "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
     "Audio & Video Codification Systems/Subcontents/Discrete Signal Examples.md",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/3-Time-frequency-analysis-filter-banks-and-transforms.pdf",
     "Audio & Video Codification Systems/Main Contents/Exam/Exam 2024.md",
     "Audio & Video Codification Systems/Subcontents/Probability Density Functions and SNR.md",
-    "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
-    "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
     "Audio & Video Codification Systems/Subcontents/Bit-rate ladder.md",
     "Audio & Video Codification Systems/Subcontents/Uses of lossless compression.md",
-    "Audio Systems/Main Contents/Questions.md",
-    "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
     "Audio Systems/Media/Pasted image 20261203011047.png",
-    "Questions.md",
     "Questions-1796210813511.webp",
     "Audio Systems/Media/Pasted Image 20261201190137_379.png",
     "Audio Systems/Media/Pasted Image 20261201160620_147.png",

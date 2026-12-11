@@ -7,5 +7,5 @@ Spherical radiation
 - Double the sound pressure (SPL), +6dB
 
 Cylindrical radiation
-- Double the distance, -3 dB
+- Double the distance, **-3 dB** - Preferred for sending audio
 - Double the sound pressure (SPL), +3dB

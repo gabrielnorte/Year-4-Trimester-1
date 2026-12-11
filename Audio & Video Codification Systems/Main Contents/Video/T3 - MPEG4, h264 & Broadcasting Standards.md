@@ -101,32 +101,83 @@ For the remaining coefficients, reverse order
 For the total zeros, count the number of total zeros before the last one
 
 Lastly, run_before encoding. **Get zeros between non-zero coefficients** and use run_before VLC tables
-## CABAC
+## Context-adaptive binary arithmetic coding (CABAC)
 As entropy coding, it's lossless, but it provides much better compression than others at the cost of not being fully compatible with all H.264 Profiles (Baseline and extended profiles)
 - More CPU usage, but more effective than CAVLC
 ![[T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx.pdf#page=63&rect=108,18,618,357|T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx, p.63]]
 Serpentine order is still used, though encoding method differs significantly
 ## H.264 Currently
-- Still used a lot, even when there are better alteratives (business prefers h264 for econoical reasons)
+- Still used a lot, even when there are better alteratives (business prefers h264 for economical reasons)
 
+# H.265 / HEVC
+Another format that offers an extra 50% in compression but patent licensing slowed down adoption. Just like JPEG 2000, even if better, it isn't really used in the current world due to patents and overall economic reasons
+
+---
 # Broadcasing Standards
 ```ad-info
 MPEG-TS also exists, it's just an MP4 container adapted to video stream
 ```
 ![[T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx.pdf#page=73&rect=29,18,708,340|T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx, p.73]]
 
-The signals can be sent by air, by satellite, or cable
+The signals can be sent by **air, by satellite, or cable**
 
-## DVB
-DVB-T -> Terrestrial 
+## Digital Video Broadcasting (DVB)
+	Europe, Africa, Australia, ...
+
+DVB-**T** -> **T**errestrial 
 DVB-T2 -> Terrestrial upgraded (2nd gen: higher capacity, H.265/UHD capable)
-DVB-C -> Cable 
-DVB-S -> Satellite
+DVB-**C** -> **C**able 
+DVB-**S** -> **S**atellite
 
-## Latam and Brazil
-Audio: AAC (royalty issues)
-## America (ATSC)
+```ad-info
+This same notation applies to all broadcasting standards
+```
+
+DVB-T2 can support MPEG-2, h.264 / AVC , h.265 / HEVC for video and **AAC, Dolby Digital (AC-3) and MP3** (Mpeg-1)
 
 
-## Chine
-Created their own system to avoid paying royalties
+DVB-T Can support:
+- MPEG-2 for SD
+- H.264 for HD
+- H.265 / HEVC for UHD/4K (*If DVB - T2*)
+
+- AAC, AC-3 (Dolby Digital), MP3 for Audio
+### DVB $\to$ IPTV
+We want to transmit through the internet, no antennas needed
+- TV manufractrurers should already establish IP connection with services
+- Clients shouldn't go directly to broadcaster's website's for IP
+
+## Integrated Services Digital Broadcasting (ISDB)
+	South America, Japan
+
+Can support:
+- MPEG 2 for SD Channels
+- h.264 for HD Channels
+
+```ad-caution
+ISDB-Tb only use -h264, no MPEG 2 (no dedicated codec for SD)
+```
+
+- AAC for Audio (royalty issues)
+
+## Advanced Television Systems Commitee (ATSC)
+	America
+
+A replacement for the analog NTSC standard, now primarily 1080i and 720p. It can carry multiple information channels on a single stream
+
+Can support:
+- MPEG-2 for SD channels
+- .h264 for HD channels
+
+- AC-3 audio
+
+## Digital Multimedia Broadcast-Terrestrial/Handheld (DTMB)
+Created their own system to avoid paying royalties, **even using they're own codec family (AVS)**
+
+Can support:
+- AVS, AVS + (Audio Video coding Standard): *Comparable to h.265*
+- AV3 competes with h.266, debatably more powerful, but avoids FFMPEG / ITU ROYALTIES
+- MPEG2, h.264
+
+- DRA (Dynamic resolution Adaptation): Competes with AAC and AC-3 (*Royalty free for chinese manufracturers*)
+- AAC, AC-3, MP2, MP3

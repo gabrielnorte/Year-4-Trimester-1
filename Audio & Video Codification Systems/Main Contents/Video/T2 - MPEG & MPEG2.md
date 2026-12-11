@@ -79,7 +79,7 @@ Like the P frame, but also uses the next frame in addition to the previous frame
 ![[T2 - MPEG y MPEG2.pptx.pdf#page=59&rect=30,66,686,249|T2 - MPEG y MPEG2.pptx, p.59]]
 
  ```ad-tldr
- **THIS IS WHAT CREATES COMPRESSION**
+ **THIS IS WHAT CREATES COMPRESSION, storing the movement vector and the residual rather than the full image**
  ![[T2 - MPEG y MPEG2.pptx.pdf#page=60&rect=88,19,652,358|T2 - MPEG y MPEG2.pptx, p.60]]
  ```
  ![[T2 - MPEG y MPEG2.pptx.pdf#page=62&rect=90,24,660,355|T2 - MPEG y MPEG2.pptx, p.62]]

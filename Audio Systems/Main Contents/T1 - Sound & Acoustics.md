@@ -9,8 +9,8 @@ The **speed of sound** can be denoted as $\text{sound speed} = \sqrt{ \frac{\tex
 - Temperature might affect as well
 
 ## Distance to source influence 
-Following the inverse square law
-$$I = \frac{QW}{4\pi r^2} \quad \quad \Delta L = 20\log_{10}\left( \frac{r_{1}}{r_{2}} \right)$$
+Following the **inverse square law**
+$$\boxed{I = \frac{QW}{4\pi r^2} \to\text{General ISL} \quad \quad \Delta L = 20\log_{10}\left( \frac{r_{1}}{r_{2}} \right) \to \text{Free field Spherical (Q=1) ISL}}$$
 	$4\pi r²$: Omnidirectional radiation of sound
 	$r_{1}$: Original distance, $r_{2}$ = New distance, $\Delta L$: Difference in levels for these distances
 	Since it's 20log, $+6 dB$ every time distance is doubled
@@ -20,17 +20,28 @@ $$\color{LIGHTGREEN}dB\text{(Any type)} + \Delta L$$
 $$\color{LIGHTGREEN}dB(Type)+dB(Gain)$$
 $$\color{RED}dB+dB$$
 $$\color{RED}dB(type)+dB(same type)$$ (unless it's a $\Delta$ measure like the headroom)
+
+Addition of the same dB types has to be done as highlighted in [[T0#Adding levels]]
 ```
 
 ```ad-info
 Doubling the distance: Reduces $I$ by 4, sound pressure by 2,  $-6 dB$
-Doubling acoustic power: Multiplies $I$ by 2, soud pressure by $1.41$ = + 3dB
+Doubling acoustic intensity: Multiplies $I$ by 2, soud pressure by $1.41$ = + 3dB
+Doubling pressure: +6dB
+Doubling power: +3dB
+Doubling Q: +3dB SIL, SPL
 ```
 
 ![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=6&rect=35,91,678,426|AES_T1_Sound_and_Acoustics_26-27, p.6]]
 
 See [[Spherical vs Cylindrical Radiation]]
 
+# Sound Field Definitions
+**Free field**: Usually for soundproof recordings, audio coming from a single source
+**Diffuse field**: Sound arriving from all directions due to environment
+
+*Critical distance* distance at which direct sound is equal in volume to the sound of the riin
+![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=8&rect=56,15,671,241|AES_T1_Sound_and_Acoustics_26-27, p.8]]
 # dB types clarification
 ## SPL vs SIL
 **S**ound **P**ressure **L**evel indicates how lound a sound is in terms of **air pressure**. When using dBs, it is based on the minimum hearing level of 20 micropascals (SPL unit)
@@ -43,7 +54,6 @@ $$SIL (dB)= 10\log_{10}\left( \frac{I}{I_{0}} \right)$$
 Where $I_{0}$ is $10^{-12} W$, as the threshold of human hearing
 
 ```ad-danger
-Note that log use in SIL. IT DOESN'T USE $20\log_{10}$, that corresponds to the conversion between volts and dB, this is differen.
 We don't really use SIL as pressure is easier to measure than $I$
 ```
 
@@ -62,7 +72,9 @@ dB's a relative measure that depends on the original unit that was transformed i
 
 ```ad-caution
 $V_{rms} = 0.707·V = \frac{V}{\sqrt{2}}$
-SO  0.707 IS USED FOR THE CONVERSION WHILE 7.75 IS USED AS PART OF THE SCALING FACTOR IN LOG
+SO  0.707 IS USED FOR THE CONVERSION WHILE 7.75 IS USED AS PART OF THE SCALING FACTOR IN LOG.
+
+**We don't use standard V though, assume all calcaulations use $Vrms$ (and thus also $Wrms$)**
 ```
 
 ```ad-important
@@ -91,12 +103,17 @@ How some frequencies, at the same volume, can be heard more or less than others.
 ## Frequency Masking
 Outside the masking range, when they're really close, we can hear frequencies as **beats**, with the beat frequency being $F_{1}-F_{2}$
 
-On reaper, using a **goniometer** helps visualizing different sinewaves, *also including panning data*
+On reaper, using a [[#Goniometer / Vectorscope]] helps visualizing different sinewaves, *also including panning data*
 - Beats can be visualized as a grid
-![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=11&rect=45,28,387,186|AES_T1_Sound_and_Acoustics_26-27, p.11]]
 
-## Temporal Masking
+## Phase and correlation
+**Correlated signals**: In-phase, Opposite-phase, any constant phase
+**Uncorrelated**: Different signals with or without different phase
+![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=12&rect=7,9,708,197|AES_T1_Sound_and_Acoustics_26-27, p.12]]
 
+On a multiple speaker setup, the delay $t_{2}-t_{1}$ between each sound arriving to the mic is:
+$$\Delta t=t_{2}-t_{1} = \frac{{d_{2}-d_{1}}}{c}$$
+	With $d_{i}$ as the distance from microphone to speaker $i$
 # Goniometer / Vectorscope
 - Out of phase sinewaves will form a circle
 
