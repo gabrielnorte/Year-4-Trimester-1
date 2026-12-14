@@ -1,62 +1,138 @@
 # Loudspeaker classification
 ## Moving-coil cone radiator
-![[T4_Sound Playback and Loudspeakers_26-27.pdf#page=3&rect=125,144,649,458|AES_T4_Sound Playback and Loudspeakers_26-27, p.3]]
+Essentially, the coil moves back and fourth due to the electric force provided by the amp and the motion created by the 2 magnets around it (acting on the electricity). Both magnets and coil "contain" the sound, which will then be transmitted acoustically through the mechanical motion (**cone transforms coil movement into sound**)
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=3&rect=73,100,655,458|AES_T4_Sound Playback and Loudspeakers_26-27, p.3]]
 The area above and under the coil are polarized, and around the center coil there's a magnetic field rotating
 	Dust cap: Not only avoids dust, but also directs the sound in a convex manner
-![[T4_Sound Playback and Loudspeakers_26-27.pdf#page=4&rect=63,14,697,454|T4_Sound Playback and Loudspeakers_26-27, p.4]]
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=4&rect=28,27,701,451|AES_T4_Sound Playback and Loudspeakers_26-27, p.4]]
 - The triangle going from small to big helps waves 
 
+```ad-info
+### Moving-coil mobility circuit
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=45&rect=57,109,657,395|AES_T4_Sound Playback and Loudspeakers_26-27, p.45]]
+```
+![[T4 - Sound Playback and Loudspeakers-1797163644804.webp]]
 ## Ribbon drivers
 Just as in microphones, there are dynamic microphones that use ribbons
-- Inducing a magnetic field on the two magnets moves the coil and creates the sound
+- Current from the amplifier excites the ribbon (not movement)
+- Current between conductors creates mechanical force
+- Movement creates sound
 
 This type of speakers provide a slope that is first -3dB/oct and then -6dB/oct
 
+```ad-caution
+Unlike ribbon microphones, ribbon drivers do have a good high frequency response
+```
 
-## Heil Transformers (Air Motion Transfers)
-![[T4_Sound Playback and Loudspeakers_26-27.pdf#page=6&rect=37,38,678,432|T4_Sound Playback and Loudspeakers_26-27, p.6]]
+## Heil Transformers (Air Motion transformers)
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=6&rect=37,38,678,432|T4_Sound Playback and Loudspeakers_26-27, p.6]]
 It uses an "accordion" type system in which motion caused by the audio signal goes through the accordion, creating distortions.
+
+Instead of pushing it forward like a cone, sound pressure complexity is captured by the accordion.
+1. Pleated diaphragm gets excited by electrical signal
+2. Magnets around it create force and thus create motion in the accordion, creating opposite direction forces that squeeze the folds
+3. When compressed, air goes out with a specific pressure, creating the sound
 
 ```ad-info
 title: Ribbon vs Heil
-Ribbon: Membrane movement between magnetic waves
-Heil: Movement through accordion membrane causing deformations between magnetic waves
+**Ribbon**: Metallic Membrane movement between magnetic plates
+**Heil**: Accordion membrane letting air out due to the motion created by force induced by the magnetic field (and input electric field)
+```
+## Planar Magnetic radiators
+Sound radiators that emit sound on a plane
+- **Hybrid [[#Moving-coil cone radiator]]-[[#Ribbon drivers]] technology**
+- *Aluminium ribbon over a mylar membrane*
+High efficiency, high power handling
+
+```ad-tldr
+Note that all the previous ones followed:
+Electric signal $\to$ Magnets create force $\to$ Motion $\to$ Air pressure
+
+For **microphones** it was the opposite
+Air pressure $\to$ Motion $\to$ Magnets create electricity due to motion $\to$ Electric signal 
+```
+## Electrostatic radiators 
+A diaphragm (with metal) between two perforated metal plates have opposite charges. Both plates create attraction force, but they're balanced until a sound voltage is attached to the plates.
+- Depending on the voltage on each plate, attraction balance will be broken and diaphragm will move to one side or the other
+- Since the movement is based on the audio signal in an oscillatory motion, the motion creates air pressure
+
+```ad-caution
+BASICALLY THE REVERSE OF CONDENSER MICROPHONES, WHERE CAPACITANCE CHANGED BASED ON DISTANCE TO THE BACKPLATE
 ```
 
-## Planar Magnetic radiators
-Emitting on a plane membrane
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=10&rect=42,29,671,269|AES_T4_Sound Playback and Loudspeakers_26-27, p.10]]
 
-## Electrostatic radiators 
-Full range radiation, works through air compression and others
-
+Pros
+- Full range radiation
+- Detailed with low distortion
+Cons:
+- Power requirement
+- Fragility
+- Cost
+- Size and placement
 ## Distributed Mode Loudspeakers
 The entire surface of the DML panel vibrates
 - Different exciters generate different modes of vibration
+- Speakers placed on a plate strategically
+
+Has a wide dispersion, diffuse sound, is **less sensitive to room acoustics** and a broad frequency range, but has a limited low frequency response and really depends on the material.
 
 ## Piezoelectric Radiators
-Sound based on acoustic impedance and the surface of the piece itself
-
-## Horns
+Sound based on acoustic impedance and the surface of the piece itself, which deforms to create sound waves.
+On microphones, deformation was caused by the soundwaves themselves
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=14&rect=39,324,524,455|AES_T4_Sound Playback and Loudspeakers_26-27, p.14]]
+# Horns
 They're just amplifiers (through impedance matching) that also direct sound 
 - They can be coupled with speakers to increase sound power
-![[T4_Sound Playback and Loudspeakers_26-27.pdf#page=15&rect=42,25,687,458|T4_Sound Playback and Loudspeakers_26-27, p.15]]
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=15&rect=42,25,687,458|AES_T4_Sound Playback and Loudspeakers_26-27, p.15]]
 ```ad-info
-Even with a lot of power, only between 1% and 5% of it comes out as sound on a speaker, making horns a lot more useful
+Even with a lot of power, only between 1% and 5% of it comes out as sound on a speaker, making horns a lot more useful.
+
+**Impedance matching refers to transmission with reduced losses**
 ```
 
 Since destructive interference happen, the sound will get amplified but the sound will be worse, hence the following frequency response
-![[T4_Sound Playback and Loudspeakers_26-27.pdf#page=16&rect=24,11,706,474|T4_Sound Playback and Loudspeakers_26-27, p.16]]
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=16&rect=24,11,706,474|AES_T4_Sound Playback and Loudspeakers_26-27, p.16]]
+	Some horn shapes can still remove significant frequency gaps
 
-## Frequency range classification
-![[T4_Sound Playback and Loudspeakers_26-27.pdf#page=17&rect=33,8,667,449|T4_Sound Playback and Loudspeakers_26-27, p.17]]
+---
+# Frequency range classification
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=17&rect=33,8,667,449|T4_Sound Playback and Loudspeakers_26-27, p.17]]
+	Bass usually under 200 Hz
+	Tweeter usually over 2k
 
-## Mounting influence
+# Mounting influence
 The way the speaker is mounted (not the enclosure) also affects the output
-- Free air = dipole effect (cancellation occurs due to opposite sides radiating opposite power)
+- Free air = dipole effect (cancellation occurs at the middle due to opposite sides radiating opposite power) 
+
+## Box Volume
+With small volumes, resonances occur with a high $Q$ ("peak pronunciation")
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=19&rect=17,211,685,455|AES_T4_Sound Playback and Loudspeakers_26-27, p.19]]
+- The bigger the volume, the lower the resonant frequency, the less Q (smoother curve) and less the power (air dissipation)
+
+## Infinite Baffle
+It refers to a dipole cancellation setup (wall in the middle). The principle above still applies though, but volume reductions are much greater since the dipole cancellation is now gone
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=20&rect=145,150,581,455|AES_T4_Sound Playback and Loudspeakers_26-27, p.20]]
+
+## Bass Reflex Enclosure 
+Refers to enclosures with a hole, usually dedicated to the resonance of bass frequencies
+- As seen in [[#Closed / Sealed box impedance]], the port itself creates a resonance in a low frequency
+
+This frequency can be adjusted internally, it depends on port Area, shape, internal labyrinths, ...
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=21&rect=56,82,698,448|AES_T4_Sound Playback and Loudspeakers_26-27, p.21]]
 
 ## Passive radiators and Band Pass enclosure
 Just with the enclosure, we can obtain either radiators or band pass filters due to the enclosure shape
 - Depending on the shape, the added radiance created by the enclosure depends on the wavelength and the actual enclosure bounds
+
+It differs from the bass reflex in that **the port is inside the enclosure, and heard from one of the ports**, this leads to the whole signal being filtered rather than just creating resonances on top of the actual speaker output
+
+## Box Shape and Diffraction influence
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=23&rect=36,48,658,458|AES_T4_Sound Playback and Loudspeakers_26-27, p.23]]
+
+```ad-info
+Above the baffle step ($\lambda/2$), diffraction might generate 6dB boosts, which can be filtered digitally
+```
 # Specifications
 ![[T4 - Sound Playback and Loudspeakers-1793642817561.webp]]
 ## Sensitivity

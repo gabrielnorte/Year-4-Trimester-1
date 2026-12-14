@@ -1,6 +1,10 @@
 # Creating filters
 We divide the spectrum in M different bands. Depending on the filter we want to apply, bands will be treated differently ()
 
+```ad-info
+## Taps
+The less taps, the less filter Impulse Response resolution. In the case of a low pass, it controls the main lobe width
+```
 ## Cosine modulation
 Just shifting a filter so it's centered on a frequency $f_{C}$
 $$filter·\cos(2\pi f_{c})$$

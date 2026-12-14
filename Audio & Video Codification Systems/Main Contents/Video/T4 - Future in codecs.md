@@ -140,6 +140,9 @@ In the video comparing VP9 and VP8, the comparison is useless since the video wa
 ```ad-info
 **Specifications**
 - Use 64x64 and 128x128 **SUPERBLOCKS**
+- More advanced Huffman coding (Daala entropy coding)
+- **Adds perceptual analysis to video (as in psychoacoustics)**
+- Intra prediction done with paeth predictor
 ```
 
 First codec to be adopted by *Apple*
@@ -151,17 +154,12 @@ AV1 was announced with the creation of the Alliance for Open Media on 1 Septembe
 
 **Google, Mozilla and Cisco** are the ones uniting their research, but largest patent belongs to GOOGLE. If any of the other companies, which are granted royalty free license to AV1 products sues google or any other, they lose their license
 - THEY'RE BENEFITING FROM STAYING IN GOOGLE, thus developing their own codec might lead to legal issues
-
-
 ## Switch frame (S-frames)
 A new interframe type that can be predicted using an already decoded reference frames from a higher resolution version of the same video to allow
 
 ```ad-info
 This approach to encoding starts to take into account video streaming, which has become more and more popular through time
 ```
-
-## Intra prediction 
-
 
 ```ad-hint
 Youtube, netflix, facebook and switch use AV1

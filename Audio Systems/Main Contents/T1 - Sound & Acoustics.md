@@ -10,7 +10,7 @@ The **speed of sound** can be denoted as $\text{sound speed} = \sqrt{ \frac{\tex
 
 ## Distance to source influence 
 Following the **inverse square law**
-$$\boxed{I = \frac{QW}{4\pi r^2} \to\text{General ISL} \quad \quad \Delta L = 20\log_{10}\left( \frac{r_{1}}{r_{2}} \right) \to \text{Free field Spherical (Q=1) ISL}}$$
+$$\boxed{I = \frac{QW}{4\pi r^2} \to\text{General ISL} \quad \quad \Delta L(dB) = 20\log_{10}\left( \frac{r_{1}}{r_{2}} \right) \to \text{Free field Spherical (Q=1) ISL}}$$
 	$4\pi r²$: Omnidirectional radiation of sound
 	$r_{1}$: Original distance, $r_{2}$ = New distance, $\Delta L$: Difference in levels for these distances
 	Since it's 20log, $+6 dB$ every time distance is doubled

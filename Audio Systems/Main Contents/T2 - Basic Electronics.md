@@ -98,21 +98,6 @@ Refers to how an electric current can be induced in any conductor when there's a
 
 Basically, when a conductor crosses a magnetic field from another conductor, **electrical current is induced**
 
-```ad-example
-### Transformer
-Works by mutual induction process
-$$W_P = V_PI_P = W_S = V_S I_S$$
-
-Energy is induced between the primary and secondary coils (separated, induction through air medium)
-- DC since a constant current will not induce a magnetic current
-
-Power ratio is then determined between the **number of wires in each coil**, which affects the **voltage, resistance and current ratio**
-![[AES T2 - Basic Electronics.pdf#page=28&rect=23,39,712,447|AES T2 - Basic Electronics, p.28]]
-	From the expression, $V_s = \frac{V_p·I_p}{I_s} = \frac{I_p}{I_s}V_p$
-	Thus $$\frac{I_p}{I_s} = \frac{N_s}{N_p}$$
-This makes sense, **the more coils in the secondary one, the more voltage on the secondary**
-```
-
 # AC Signal delays
 $$V_{0}\sin(wt+\phi)$$
 - Phase $\phi$ introduced in the presence of impedance components
@@ -135,7 +120,7 @@ Resistance is the special case when $\phi = 0$ and reactance when $\phi = \pm 90
 The filter order is defined by the amount of *reactive* (L or C) elements. And the slope is:
 - 1st order: 6dB / oct
 - 2nd order: 12 dB / oct
-- ...
+- 3rd order: 18 db / oct
 *Quality factor (Q) defines the bandwidth of the filter and is expressed as the ratio between the reactance and the resistance of the filter*
 
 ```ad-important
@@ -147,9 +132,12 @@ For any filter, the cutoff starts once it goes down -3dB from the normal pass
 ```
 
 ## RC Circuits
+$$\frac{1}{2\pi RC}$$
 ![[AES T2 - Basic Electronics.pdf#page=37&rect=81,27,671,447|AES T2 - Basic Electronics, p.37]]
-
+**Circuit is just a series cascade of HPF and LPF**
+![[AES T2 - Basic Electronics.pdf#page=39&rect=19,205,713,455|AES T2 - Basic Electronics, p.39]]
 ## RL Circuits
+$$\frac{R}{2\pi L}$$
 ![[AES T2 - Basic Electronics.pdf#page=38&rect=79,30,682,450|AES T2 - Basic Electronics, p.38]]
 
 # LC / RLC Circuits
@@ -158,10 +146,14 @@ A circuit that creates resonance at a specific frequency with an inductor $L$ an
 As said before, this circuits oscillates, and it's oscillation frequency depends on both $L$ and $C$, and depending on the quality factor, this can ressemble a band pass or a narrow peak
 
 ## Passive Filters
+```ad-caution
+These filters 
+```
 ![[AES T2 - Basic Electronics.pdf#page=42&rect=82,5,687,447|AES T2 - Basic Electronics, p.42]]
 ![[AES T2 - Basic Electronics.pdf#page=43&rect=74,14,688,450|AES T2 - Basic Electronics, p.43]]
 ```ad-important
-$f_r$ stands for the resonance frequency. Thus, even though it's a bandpass, the cutoff frequencies for HPF and LPF are not specifieid
+$f_r$ stands for the resonance frequency. Thus, even though it's a bandpass, the cutoff frequencies for HPF and LPF are not specified.
+We must obtain them either through the bandwidth (if symmetric around $f_r$) or by explicit mention $f_L$ and $f_H$
 ```
 
 # Transformers
@@ -181,3 +173,32 @@ $$x_{1}:x_{2}$$
 - $x_{1}:$ Original voltage (primary coil)
 - $x_{2}$: Voltage at the output (secondary coil)
 
+```ad-example
+### Transformer
+Works by mutual induction process
+$$W_P = V_PI_P = W_S = V_S I_S$$
+
+Energy is induced between the primary and secondary coils (separated, induction through air medium)
+- DC since a constant current will not induce a magnetic current
+
+Power ratio is then determined between the **number of wires in each coil**, which affects the **voltage, resistance and current ratio**
+![[AES T2 - Basic Electronics.pdf#page=28&rect=23,39,712,447|AES T2 - Basic Electronics, p.28]]
+	From the expression, $V_s = \frac{V_p·I_p}{I_s} = \frac{I_p}{I_s}V_p$
+	Thus $$\frac{I_p}{I_s} = \frac{N_s}{N_p}$$
+This makes sense, **the more coils in the secondary one, the more voltage on the secondary**
+```
+
+---
+# Electro Mechanical Acoustic Analogies
+## Helmholtz resonator
+![[AES T2 - Basic Electronics.pdf#page=52&rect=28,291,710,448|AES T2 - Basic Electronics, p.52]]
+
+# Active Components
+- **Vacuum Tubes**: Diodes, triodes, ... (Provide non linear response)
+- **Transistors**: 
+- **Operational Amplifiers:**
+	- Can *addition, subtraction, integration and differentiation*
+	- Essential for power regulation, voltage, active filters 
+
+## Active Filters (OpAmps)
+![[AES T2 - Basic Electronics.pdf#page=59&rect=31,21,639,454|AES T2 - Basic Electronics, p.59]]
