@@ -79,11 +79,18 @@ Like the P frame, but also uses the next frame in addition to the previous frame
 ![[T2 - MPEG y MPEG2.pptx.pdf#page=59&rect=30,66,686,249|T2 - MPEG y MPEG2.pptx, p.59]]
 
  ```ad-tldr
- **THIS IS WHAT CREATES COMPRESSION, storing the movement vector and the residual rather than the full image**
+ **THIS IS WHAT CREATES COMPRESSION, storing the movement vector and the residual rather than the full image**.
+Simply using P and B frames instead of I frames already performs compression
  ![[T2 - MPEG y MPEG2.pptx.pdf#page=60&rect=88,19,652,358|T2 - MPEG y MPEG2.pptx, p.60]]
  ```
  ![[T2 - MPEG y MPEG2.pptx.pdf#page=62&rect=90,24,660,355|T2 - MPEG y MPEG2.pptx, p.62]]
- Imagine that, initially, we had IBP, IBP, the extra B's are added for interpolation
+ISDB: Integrated System Digital Broadcasting
+ATSC: Advanced Television Systems committee
+DVB: Digital Video Broadcasting
+DTMB: Digital Multimedia Broadcast (Terrestrial)
+	- AVS
+	- DRA
+Imagine that, initially, we had IBP, IBP, the extra B's are added for interpolation
 We are only using the full picture in the intraframe
 - Using only B frames from start to end (IBP) might create issues, P is also needed as it knows the difference from the intra frame
 
@@ -112,9 +119,10 @@ Present frame is predicted by using estimated motion vectors and the previous fr
 - **This information is used for motion compensation, thus compression**
 
 **1. Motion Analysis Stage**
-- Displacement vectors for every pixel or a set of pixels in image planes from sequential images are estimated (FROM MOTION ESTIMATION)
+- Displacement vectors for every pixel or a set of pixels in image planes from sequential images are estimated (FROM [[#Motion Estimation]])
 **2. Prediction and Differentiation**
 - Present frame is predicted by using estimated motion vectors and the previous frame. The prediction error is then calculated
+- Compression since we predict frame only using prev frame and predicted movement, which is better than loading a full game
 **3. Encoding**
 - THE REST OF THE PIPELINE (DCT, QUANTIZATION, RLE, HUFFMAN CODING)
 ![[T2 - MPEG y MPEG2.pptx.pdf#page=81&rect=147,20,588,333|T2 - MPEG y MPEG2.pptx, p.81]]

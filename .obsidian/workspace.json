@@ -6,7 +6,7 @@
       {
         "id": "6fa0dae91da62d16",
         "type": "tabs",
-        "dimension": 82.32731798382078,
+        "dimension": 81.65422885572139,
         "children": [
           {
             "id": "a555b94068194e33",
@@ -40,6 +40,34 @@
             "state": {
               "type": "markdown",
               "state": {
+                "file": "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2. Quantization and Entropy Coding"
+            }
+          },
+          {
+            "id": "473562f066fda406",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "T3 - MPEG4, h264 & Broadcasting Standards"
+            }
+          },
+          {
+            "id": "12d8adcf7588c2db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
                 "file": "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
                 "mode": "source",
                 "source": false
@@ -49,47 +77,65 @@
             }
           },
           {
-            "id": "473562f066fda406",
+            "id": "9926aec0370b1ef3",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "Audio & Video Codification Systems/Main Contents/Video/Video Notes.md"
+                "file": "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Video Notes"
+              "icon": "lucide-file",
+              "title": "T3 - MPEG4, h264 & Broadcasting Standards"
             }
           },
           {
-            "id": "12d8adcf7588c2db",
+            "id": "d0dfde0c536ad9c1",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio & Video Codification Systems/Theory Notes/T4 - Future in codecs (updated 2026).pptx.pdf",
+                "page": 45,
+                "left": -12,
+                "top": 165,
+                "zoom": 1.3135416666666666
+              },
+              "icon": "lucide-file-text",
+              "title": "T4 - Future in codecs (updated 2026).pptx"
+            }
+          },
+          {
+            "id": "72fa065945f38daf",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
                 "file": "Audio & Video Codification Systems/Theory Notes/T1 - JPEG y JPEG 2000.pdf",
-                "page": 80,
-                "left": -11,
-                "top": 29,
-                "zoom": 1.3239583333333333
+                "page": 95,
+                "left": -12,
+                "top": 387,
+                "zoom": 1.3135416666666666
               },
               "icon": "lucide-file-text",
               "title": "T1 - JPEG y JPEG 2000"
             }
           },
           {
-            "id": "9926aec0370b1ef3",
+            "id": "bfd0c6561c93ba0f",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
-                "page": 2,
-                "left": -9,
-                "top": 757,
-                "zoom": 1.5994127516778525
+                "file": "Audio & Video Codification Systems/Theory Notes/T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx.pdf",
+                "page": 38,
+                "left": -12,
+                "top": 171,
+                "zoom": 1.3135416666666666
               },
               "icon": "lucide-file-text",
-              "title": "Exam Dec."
+              "title": "T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx"
             }
           },
           {
@@ -98,12 +144,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Audio & Video Codification Systems/Labs/Lab 3.md",
+                "file": "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab 3"
+              "title": "T3 - MPEG4, h264 & Broadcasting Standards"
             }
           },
           {
@@ -207,12 +253,12 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 6
       },
       {
         "id": "872383af69fbb505",
         "type": "split",
-        "dimension": 17.672682016179216,
+        "dimension": 18.345771144278608,
         "children": [
           {
             "id": "9e6cfc8e89dbb21a",
@@ -240,7 +286,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
+                    "file": "Audio & Video Codification Systems/Theory Notes/T4 - Future in codecs (updated 2026).pptx.pdf",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -314,7 +360,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 268.5
+    "width": 267.5
   },
   "right": {
     "id": "ae0b87abab691d4b",
@@ -420,45 +466,45 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "6375e76467e7512a",
+  "active": "d0dfde0c536ad9c1",
   "lastOpenFiles": [
-    "Audio & Video Codification Systems/Main Contents/Video/Video Notes.md",
-    "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
-    "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
-    "Audio & Video Codification Systems/Theory Notes/T1 - JPEG y JPEG 2000.pdf",
-    "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/5-Audio-coding-standards.pdf",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/6-Neural-audio-compression.pdf",
-    "Audio & Video Codification Systems/Theory Notes/T2 - MPEG y MPEG2.pptx.pdf",
     "Audio & Video Codification Systems/Theory Notes/T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx.pdf",
+    "Audio & Video Codification Systems/Theory Notes/T2 - MPEG y MPEG2.pptx.pdf",
     "Audio & Video Codification Systems/Theory Notes/T4 - Future in codecs (updated 2026).pptx.pdf",
-    "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
-    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/3-Time-frequency-analysis-filter-banks-and-transforms.pdf",
     "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
+    "Audio & Video Codification Systems/Main Contents/Exam/Audio_and_Video_Coding_Practice_Exam.pdf",
+    "Audio & Video Codification Systems/Theory Notes/T1 - JPEG y JPEG 2000.pdf",
+    "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/6-Neural-audio-compression.pdf",
+    "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md",
+    "Chat Exam.md",
+    "Audio & Video Codification Systems/ContentsRepo/audio-coding-materials/lectures/3-Time-frequency-analysis-filter-banks-and-transforms.zip",
+    "Audio & Video Codification Systems/Theory Notes/T2 - MPEG y MPEG2.pptx.zip",
+    "Audio & Video Codification Systems/Main Contents/Video.zip",
+    "T0-1797180161401.webp",
+    "T4 - Sound Playback and Loudspeakers-1797166207908.webp",
+    "Audio & Video Codification Systems/Main Contents/Audio/5. Audio Coding Standards.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
+    "Audio & Video Codification Systems/Main Contents/Exam/Exam Dec..pdf",
+    "Audio & Video Codification Systems/Labs/Lab 3.md",
+    "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
+    "Audio & Video Codification Systems/Main Contents/Audio/WrittenNotes/AudioNotes.md",
+    "Audio & Video Codification Systems/Subcontents/Bit-rate ladder.md",
+    "Audio & Video Codification Systems/Main Contents/Video/Video Notes.md",
     "Audio Systems/Seminars/Redone/Seminar 2.md",
     "Audio & Video Codification Systems/Main Contents/Video/Seminars/Seminar 2.md",
     "Audio & Video Codification Systems/Main Contents/Audio/6. Neural Audio Compression.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/5. Audio Coding Standards.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
     "Audio & Video Codification Systems/Subcontents/Hz to Bark Visualization.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md",
     "Audio & Video Codification Systems/Main Contents/Exam/Exam 2024.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/WrittenNotes/AudioNotes.md",
-    "Audio & Video Codification Systems/Labs/Lab 3.md",
-    "Audio Systems/Seminars/AES S2 - Microphones_26-27.pdf",
-    "Audio & Video Codification Systems/Main Contents/Audio/WrittenNotes",
     "Audio Systems/Seminars/Seminar2.md",
     "Audio Systems/Main Contents/T0.md",
     "Audio Systems/Main Contents/T1 - Sound & Acoustics.md",
-    "T0-1797180161401.webp",
     "Audio Systems/Main Contents/T4 - Sound Playback and Loudspeakers.md",
     "Audio Systems/Subcontents/Special Applications.md",
     "Audio Systems/Seminars/Seminar 1 T2.md",
-    "Audio Systems/WrittenNotes/T4 - Speaker Notes.md",
-    "Audio Systems/Seminars/Seminar 4.md",
-    "T4 - Sound Playback and Loudspeakers-1797166207908.webp",
     "Audio Systems/Media/T4 - Sound Playback and Loudspeakers-1797163644804.webp",
     "Audio Systems/Media/T0-1797037651928.webp",
     "Audio Systems/Media/Pasted image 20261212012620.png",

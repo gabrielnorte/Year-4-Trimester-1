@@ -171,7 +171,7 @@ Can support:
 
 - AC-3 audio
 
-## Digital Multimedia Broadcast-Terrestrial/Handheld (DTMB)
+## Digital Multimedia Broadcast - Terrestrial/Handheld (DTMB)
 Created their own system to avoid paying royalties, **even using they're own codec family (AVS)**
 
 Can support:

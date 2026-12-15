@@ -24,7 +24,7 @@ As in audio, we will take human limitations for compression purposes. The human 
 
 **JPEG** is heavily used in computing and internet, and its compression factor can be adjusted at will
 - Though being lossy, the image can't really be recovered
-# Quantization
+# Analog to digital
 With the image divided into grids, then assign the entire grid a single pixel color
 ![[T1 - JPEG y JPEG 2000.pdf#page=24&rect=87,11,472,302|T1 - JPEG y JPEG 2000, p.24]]
 	8x8 grids are used, and how much pixels they affect depends on the compression factor / quality. No compression would be fitting the 8x8 grid to 64 pixels (1:1 correspondance)
@@ -45,6 +45,8 @@ This is all based on the formula:
 
 After this compression, we can then apply **run length** encoding on the DCT output, which encodes the image even further
 
+## Quantization
+The DCT result is then quantized using a quantization matrix
 ## Serpentine pattern
 ![[T1 - JPEG y JPEG 2000.pdf#page=40&rect=91,96,582,271|T1 - JPEG y JPEG 2000, p.40]]
 **This zig zag patterns places all the zero components together so that RLE can group them in a single group**
