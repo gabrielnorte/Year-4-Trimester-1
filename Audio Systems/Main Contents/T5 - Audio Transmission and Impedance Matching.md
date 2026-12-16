@@ -51,7 +51,9 @@ Thus shielding has the same effect as increasing the capacitance, creating a hig
 
 
 ```ad-info
+### Common mode signal and Common mode signal rejection ratio
 ![[AES_T5 - Audio Transmission and Impedance Matchin.pdf#page=17&rect=49,16,664,443|AES_T5 - Audio Transmission and Impedance Matchin, p.17]]
+**Given that the actual signal contents are different ($+V$ and $-V$) in a balanced circuit, the common signal can be rejected as it is noise**
 ```
 
 ## Twisted Pair

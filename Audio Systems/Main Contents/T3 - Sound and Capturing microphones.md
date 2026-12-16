@@ -133,6 +133,8 @@ For directional microphones, getting close to the object that emits sound will c
 # Dual diaphragm microphones
 Some of the first order polar patterns are not fully achievable with a single diaphragm, thus some shapes like subcardioid need at least 2 diaphragms:
 ![[AES_T3_Sound_Capturing_and_Microphones_26-27.pdf#page=21&rect=37,41,699,378|AES_T3_Sound_Capturing_and_Microphones_26-27, p.21]]
+	**Rule of thumb**: Subtraction creates 2 circles, thus only bidirectional and super / hyper cardioid
+
 # Special Microphones
 See [[Special Applications]]
 
