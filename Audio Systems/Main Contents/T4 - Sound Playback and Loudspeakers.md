@@ -157,7 +157,6 @@ The sensitivity is always measured on-axis, so that the wavelengths look the sam
 What was said before, not all speakers handle directivity the same, some speakers can direct on a wider range than others
 - It can be controlled with **horns**
 
-
 # Crossovers
 They arise from the need to separate audios into different bands to send them to different channels (Tweeter, bass, ...)
 - Passive crossovers - *After amp*
@@ -165,17 +164,29 @@ They arise from the need to separate audios into different bands to send them to
 - Active Crossovers  - *Before amp*
 	- Separate with an active two way filter, then sent to a power amplifier with different drivers
 
+```ad-info
+The crossover frequency can vary between systems, at the [[#Specifications]]
+```
+
 They are both circuits, but one uses passive components and the other active ones, so the only differences is in the setup:
 ![[T4 - Sound Playback and Loudspeakers-1793643675804.webp]]
 	Due to the high amount of impedance components on the passive circuits, there's a lot of power consumption
-# Subwoofer alignment
-Aligning subwoofers is important for various acoustic and physical reasons
+
+# Driver Alignment
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=34&rect=53,59,670,446|AES_T4_Sound Playback and Loudspeakers_26-27, p.34]]
+## Subwoofer alignment
+Aligning subwoofers with the rest of the sound is important for various acoustic and physical reasons. The main one **is aligning subwoofer timing sound to the rest of the system ($>$ crossover frequency)**
+
 - Radiation should usually go to the public, while minimizing to the stage to avoid unnecessary rumbling
 	- *STACKED* and *SEPARATED* woofers work best for this (in opposite directions with opposite phase, aligned to have same waves)
 
-# Onstage monitoring
+# Live setupts
+## Onstage monitoring
 As said  in [[T1 - Sound & Acoustics]]]], line arrays benefit from cylindrical radiation, thus more power radiated with less distance falloff
 ![[T4 - Sound Playback and Loudspeakers-1793646442198.webp]]
+
+## P.A / F.O.H Systems
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=42&rect=23,20,702,481|AES_T4_Sound Playback and Loudspeakers_26-27, p.42]]
 
 # Loudspeaker connection
 A good balance is series-parallel, as it avoids the issue of extremely high current at the cost of low impedance
@@ -189,12 +200,14 @@ Parallel connections end up being less costly in terms of impedance, even with m
 	- THIS CAN BURN THOUGH (HIGH CURRENT)
 	- Abusing parallel speakers might create **way too much current, which is a problem**
 
-
+---
 # Impedance
 In the context of loudspeakers, impedance indicates how much the driver opposes the **electrical current** from the amplifier. Because the driver is an electromechanical device, the **mechanical motion** of the cone generates a reverse voltage that directly alters this electrical impedance across different frequencies.
 
 ```ad-tldr
-Basically, a sound wave is generated from the mechanical motion of the speaker driver, this motion is introduced by an electric current which is opposed by an electrical impedance
+Basically, a sound wave is generated from the mechanical motion of the speaker driver, this motion is introduced by an electric current which then creates movement as its surrounded by magnets. Due to this movement, an **opposing** voltage is created, leading to the impedance peak.
+
+This peak is then shifte based on the box's properties
 ```
 
 So, depending on the type of enclosure the driver's located in, the impedance curves along the frequency will change. Also note that, for all the following, **peaks and dips always come with a phase = 0 at that frequency**
@@ -221,16 +234,20 @@ With free air, we can also find a single peak, though the impedance curve (match
 
 ```ad-question
 When enclosed, does the peak move straight to the resonant frequency of the box or is it still a combination between box + driver + anything ...?
+It's a combination
 ```
 
 ## Bass reflex open
 With the bass reflex, we go from 1 peak to *2 different peaks* due to the presence of a port as an additional air flow medium
-- $f_{low}$: Resonant frequency of the box ("unloaded")
-- $f_{high}$: Resonant frequency of the driver
+- $f_{low}$: **Resonant frequency of the box ("unloaded")**
+- $f_{high}$: **Resonant frequency of the driver**
 	These last two were in one same peak in the sealed box case
-- $f_{port}$: THE REASON WHY THIS DOESN'T CREATE A PEAK IS BECAUSE IT'S A PROPERTY OF THE ENCLOSURE. The circuit doesn't need to opposite with as much strength given that it's not a resonance generated at the driver. Resonance in the port manifested as air pressure reduces motion of the cone (which vibrates), thus creating the peak
+- $f_{port}$: THE REASON WHY THIS DOESN'T CREATE A PEAK IS BECAUSE IT'S A PROPERTY OF THE ENCLOSURE. The circuit doesn't need to oppose with as much strength given that it's not a resonance generated at the driver. Resonance in the port manifested as air pressure reduces motion of the cone (which vibrates), thus creating the minimum as without movement, **no opposing voltage can be generated**.
+- TLDR, IT'S NOT A RESONANCE OF THE DRIVER, THUS MOTION DOES NOT HAPPEN, instead, resonance at the box creates pressure and removes whatever movement there was, since no movement no voltage induced
 ![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=50&rect=59,18,660,445|AES_T4_Sound Playback and Loudspeakers_26-27, p.50]]
 ```ad-caution
 The top-left graph saying tha the middle is the resonant frequency of the box is a generalization. **It's the resonant frequency of the port, but since the box resonances are controlled through the port, they're simply labeled as box resonances**. Still, the behavior matches with the port as it reduces motion at the cone due to resonance outside the driver
 ```
-
+# Summary
+![[T4 - Sound Playback and Loudspeakers-1797381605052.webp]]
+![[T4 - Sound Playback and Loudspeakers-1797381617565.webp]]![[T4 - Sound Playback and Loudspeakers-1797381634105.webp]]![[T4 - Sound Playback and Loudspeakers-1797381661809.webp]]![[T4 - Sound Playback and Loudspeakers-1797381679850.webp]]![[T4 - Sound Playback and Loudspeakers-1797381689948.webp]]![[T4 - Sound Playback and Loudspeakers-1797381704475.webp]]

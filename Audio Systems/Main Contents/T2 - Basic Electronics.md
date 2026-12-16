@@ -101,8 +101,7 @@ Basically, when a conductor crosses a magnetic field from another conductor, **e
 # AC Signal delays
 $$V_{0}\sin(wt+\phi)$$
 - Phase $\phi$ introduced in the presence of impedance components
-
-$$\boxed{\text{{\color{LIGHTGREEN}Resistor}: V and I in phase} \quad {\color{Yellow}Capacitor}: \text{V and I delayed by } \frac{\pi}{2} \quad {\color{SKYBLUE}Inductor}: \text{V and I anticipated by } \frac{\pi}{2}}$$
+$$\boxed{\text{{\color{LIGHTGREEN}Resistor}: V and I in phase} \quad {\color{Yellow}Capacitor}: \text{V delays I by } \frac{\pi}{2} \quad {\color{SKYBLUE}Inductor}: \text{V anticipates I by } \frac{\pi}{2}}$$
 ## Impedance $Z$
 $$Z = R+jX_{t}$$
 $$|Z| = \sqrt{ R²+X_{t}^2 }$$
