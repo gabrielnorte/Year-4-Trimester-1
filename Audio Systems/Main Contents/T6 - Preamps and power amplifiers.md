@@ -91,8 +91,7 @@ Made to accomplish addition, subtraction, integration and differentiation. Due t
 They're essentially dc-coupled voltage amplifiers with high gain, wide bandwidth, high input impedance, low output impedance
 ![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=20&rect=4,21,711,463|AES T6 - Preamps and Power Amplifiers [2026-27], p.20]]
 ## Preamps vs Power Amplifiers
-Both have **input** and **output** amplification
-
+Both have *input* and *output* amplification
 **For preamps:**
 - It boosts mic / instrument (input) output signal to the line level ($\mu V\to mV$) using the **gain** formula
 - Enriches and shapes the sound, and relies on **voltage** input-output amplification ($A_{V}$ will usually be used for preamps)
@@ -103,10 +102,138 @@ Both have **input** and **output** amplification
 - Converts from *line level to power level*
 ![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=21&rect=160,80,572,171|AES T6 - Preamps and Power Amplifiers [2026-27], p.21]]
 
-# Microphone Amplifiers
+# Microphone (Pre)Amplifiers
+*Their purpose is to simply recover as much of the available microphone output as possible*
+
+Since microphones output really low levels, we need a voltage gain of around 1000 V (60 dB) to reach **standard line levels (1.23 V)**
+For that, we use a *PREAMP*
+
+```ad-info
+They're available as stand-alone devices or as part of a mixing console (or audio interface, as the knob)
+```
+
+Not only the output is really low, but it's affected by the **signal loss** ([[T5 - Audio Transmission and Impedance Matching#Impedance Matching vs Bridging]])
+
+Microphone preamps are characterized **by the audio transformers they use**
+- All of them have limitations such as limited bandwidth, high signal and phase distortion and mediocre transient responses
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=24&rect=79,34,657,210|AES T6 - Preamps and Power Amplifiers [2026-27], p.24]]
+	Notice the impedance bridging, sending a lot more volts at the output ($Z_{L}$)
+
+## Gain
+As stated before, maximum gain can go up to $60 -80dB$, while as minimum, gain should be around $0-12dB$
+Some microphones are highly sensitive though, *so an input attenuator / pad* might be needed before the preamp (might avoid overload if level is already high)
+
+The preamp's input impedance can alter the mic's response
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=25&rect=106,16,640,259|AES T6 - Preamps and Power Amplifiers [2026-27], p.25]]
+	Note that the impedance changes along the frequency, thus changing the voltage in the impedance bridge between the mic and preamp
+
+A switch with the settings `Hiz`and `Loz`is often offered, and it changes the impedance of the preamp to a different graph
+
+## Noise
+The random motion of electrons inside the conductor creates a voltage called *thermal noise / white noise / Johnson noise*
+
+We aim to minimize the SNR at the output of the preamp
+- Equivalent Input Noise (EIN) (only preamp)
+- Johnson noise (only microphone)
+- Importance of Impedance Matching to maximize the SNR
+
+### Bandwidth and phase distortion
+Given that waveform fidelity is essential, we must avoid both **phase distortion**:
+- Low frequency phase distortions: Muddy bass
+- High frequency phase distortions: harshness or mid range smear
+
+### Common Mode Rejection (CMRR), Phantom power, RF immunity
+CMRR is rarely an issue because of how small the common impedances are in dynamic microphones.
+- It depends on impedance balance though
+
+```ad-caution
+WITH PHANTOM POWER, HIGH CMRR CAN BE DIFFICULT TO ACHIEVE
+- Since phantom power is fed to pins 2 and 3, which are supposed to carry complementary signals, the addition of an extra voltage to the signal can introduce imbalance between the two legs if the feed resistors are not perfectly matched, which reduces common-mode rejection and lets interference through as if it were signal.
+```
+
+RF Interference (unwanted radio frequency) is also a huge problem, as the amplifier is not able to fully remove it and thus, it gets demodulated 
 
 
+## Soundcard
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=30&rect=17,74,710,427|AES T6 - Preamps and Power Amplifiers [2026-27], p.30]]
+	**PREAMP GOES BEFORE $A/D$ CONVERTER**
+
+## dBFS Conversions
+- Voltage to $dBFS$ conversion requires a maximum input voltage of a digital system ($V_{MAX_{IN}}$)
+- $dBfs$ to voltage conversion requires a maximum output voltage of a digital system
+
+**Between conversions, only the reference voltage changes**
+$$\boxed{dBFS = 20\log\left( \frac{V_{IN}}{V_{MAX_{IN}}} \right)}$$
+$$\boxed{V_{OUT}= V_{MAX_{OUT}}·10^{dBFS/20}}$$
+
+```ad-example
+With a setup that uses focusrite, we can simply take the maximum input and outputs of the interface
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=32&rect=8,60,707,475|AES T6 - Preamps and Power Amplifiers [2026-27], p.32]]
+```
 # Power Amplifiers
+Power gain is given as a function of the impedance of the load (impedance bridging)
+- Part of it dissipated as heat and the rest into speaker kinetics
+
+## Specifications
+- Voltage gain and power delivery
+- Sensitivity and maximum input value
+- Frequency response
+- Power bandwidth and maximum power 
+- Slew rate (transient response)
+- Distortion (THD+N, IMD)
+- Damping factor (Ratio between impedance of the loudspeaker and the amp output)
+
+## Voltage Gain and power delivery
+Amplifiers usually designed for constant voltage gain, and the power depends on the  load impedance of the loud speaker (the other impedance is the input, set by the power amp output)
+
+Given that the amplification depends on the impedances, instead of changing the resistances, **we can simply change the input**
+$$A_{V} = \frac{V_{out}}{V_{in}}$$
+- Decrease $V_{in}$ to increase gain
+- Increase $V_{in}$ to decrease gain
+
+## Sensitivity
+**Input sensitivity tells you how much input voltage an amplifier needs to produce its rated output power.**
+
+Maximum input voltage indicates the maximum allowed RMS voltage at the input and corresponds with the lowest gain value of the input potentiometer
+In other words, *how much voltage the amplifier can accept at its input without exceeding its input limits*.
+
+```ad-example
+If $V_{in} > V_{MAX_IN}$ (Maximum input level)
+- Amplifier might be overloaded $\to$ CLIPPING
+- Harmonic Distortion apears
+- Tweeter overheating
+```
+
+## Frequency response 
+It extends pasts the human hearing boundaries to ensure boundary artifacts can't be heard (**flat response and linearity around the audible zone**)
+- High frequency extension: Reduction of slew induced distortion (SID)
+- Low frequency extension: Reduction of DC distortion (blocking capacitors)
+
+## Power bandwidth
+Power bandwidth is the frequency range for which the amplifier can maintain a power of at least HALF of the maximum output power (i.e., up to a frequency of at least -3dB of the maximum Vrms).
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=41&rect=76,19,670,238|AES T6 - Preamps and Power Amplifiers [2026-27], p.41]]
+
+## Rated output power
+Refers to the maximum continuous power a loudspeaker can delivered
+- Usually measured with a sinewave, at the onset of clipping
+
+Aproximately, it must be:
+- Twice the continuous power value of the loudspeaker, to ensure headroom and avoid clipping
+- Equal to the program or RMS power value of the loudspeaker to which it is connected
+- Half the peak power value of the loudspeaker to which it is connected, to protect the tweeter for transient damaging
+
+## Slew rate (Transient response)
+Measures how well the amplifier responds to sudden peaks
+$$SR = 2\pi f·V_{peak}·10^{-6} (V/\mu s)$$
+
+A reduced slew rate (often the same as a bad or slow transient response) might create **slew induced distortion**, and it can lead to TRANSIENT INTERMODULATION DISTORTION (**TID**)
+
+## Harmonic Distortion
+Undesired distortions produced by **amplifier's non linearity**
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=46&rect=64,36,666,229|AES T6 - Preamps and Power Amplifiers [2026-27], p.46]]
+
+## Intermodulation distortion
+Arising from the undesired sound of frequency components that create **partial harmonics, which are more physically annoying**
 ## Damping factor 
 Being *the ratio between loudspeaker load impedance and output (amp) impedance $\frac{Z_{speaker}}{Z_{input}}$*, **it measures the capacity of the amplifier to control and attenuate the movement of the loudspeaker in the mechanical resonance zone**
 

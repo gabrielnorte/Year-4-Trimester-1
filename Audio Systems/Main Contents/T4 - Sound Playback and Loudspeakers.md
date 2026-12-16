@@ -114,7 +114,7 @@ With small volumes, resonances occur with a high $Q$ ("peak pronunciation")
 It refers to a dipole cancellation setup (wall in the middle). The principle above still applies though, but volume reductions are much greater since the dipole cancellation is now gone
 ![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=20&rect=145,150,581,455|AES_T4_Sound Playback and Loudspeakers_26-27, p.20]]
 
-## Bass Reflex Enclosure 
+	## Bass Reflex Enclosure 
 Refers to enclosures with a hole, usually dedicated to the resonance of bass frequencies
 - As seen in [[#Closed / Sealed box impedance]], the port itself creates a resonance in a low frequency
 
@@ -248,6 +248,20 @@ With the bass reflex, we go from 1 peak to *2 different peaks* due to the presen
 ```ad-caution
 The top-left graph saying tha the middle is the resonant frequency of the box is a generalization. **It's the resonant frequency of the port, but since the box resonances are controlled through the port, they're simply labeled as box resonances**. Still, the behavior matches with the port as it reduces motion at the cone due to resonance outside the driver
 ```
+
+## Bass reflex vs closed box vs Free Air FREQ RESPONSES
+![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=52&rect=42,25,703,475|AES_T4_Sound Playback and Loudspeakers_26-27, p.52]]
+	A dip is created instead of a peak due to the same reason as impedance, **the coil movement drops to a minimum when the port creates resonance**
+	The other resonance peaks don't act as spikes due to the impedance, generating a counter current from the motion, which damps it
+
+```ad-tldr
+So the full thing about impedance peaks and resonances is 
+Loudspeaker creates current, current between magnets moves coil (or ribbon), coil generates sound through the cone, resonance appears and cone moves more, impedance peak due to sudden resonance, generates counter electricity, counter emf creates movement again, smoothing peak and acoustically, smoothing the resonance
+
+(Electric to motion to sound, resonance (sound) to motion to electric, then motion again)
+```
+
+
 # Summary
 ![[T4 - Sound Playback and Loudspeakers-1797381605052.webp]]
 ![[T4 - Sound Playback and Loudspeakers-1797381617565.webp]]![[T4 - Sound Playback and Loudspeakers-1797381634105.webp]]![[T4 - Sound Playback and Loudspeakers-1797381661809.webp]]![[T4 - Sound Playback and Loudspeakers-1797381679850.webp]]![[T4 - Sound Playback and Loudspeakers-1797381689948.webp]]![[T4 - Sound Playback and Loudspeakers-1797381704475.webp]]
