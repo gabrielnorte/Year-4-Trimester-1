@@ -6,7 +6,7 @@
       {
         "id": "6fa0dae91da62d16",
         "type": "tabs",
-        "dimension": 81.09452736318407,
+        "dimension": 80.90796019900498,
         "children": [
           {
             "id": "a555b94068194e33",
@@ -28,7 +28,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Audio Systems/TheoryContents/AES_T5 - Audio Transmission and Impedance Matchin.pdf",
+                "file": "TheoryContents/AES_T5 - Audio Transmission and Impedance Matchin.pdf",
                 "page": 16,
                 "left": -12,
                 "top": 137,
@@ -44,7 +44,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
+                "file": "TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
                 "page": 44,
                 "left": -12,
                 "top": 297,
@@ -74,7 +74,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
+                "file": "TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
                 "page": 21,
                 "left": -12,
                 "top": 507,
@@ -90,7 +90,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Audio Systems/TheoryContents/AES_Overview-26-27.pdf",
+                "file": "TheoryContents/AES_Overview-26-27.pdf",
                 "page": 8,
                 "left": -12,
                 "top": 537,
@@ -106,7 +106,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Audio Systems/TheoryContents/AES T2 - Basic Electronics.pdf",
+                "file": "TheoryContents/AES T2 - Basic Electronics.pdf",
                 "page": 30,
                 "left": -12,
                 "top": 14,
@@ -154,7 +154,7 @@
       {
         "id": "872383af69fbb505",
         "type": "split",
-        "dimension": 18.90547263681592,
+        "dimension": 19.092039800995025,
         "children": [
           {
             "id": "9e6cfc8e89dbb21a",
@@ -228,8 +228,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
-                "matchingCase": false,
+                "query": "Sound Playback",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -362,52 +362,52 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "05d12529eec68f16",
+  "active": "abad818d8a1d64f3",
   "lastOpenFiles": [
-    "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
-    "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
-    "Audio Systems/TheoryContents/AES_Overview-26-27.pdf",
-    "Audio Systems/TheoryContents/AES_T5 - Audio Transmission and Impedance Matchin.pdf",
-    "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
-    "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
-    "Audio Systems/Main Contents/T4 - Sound Playback and Loudspeakers.md",
-    "Audio Systems/Main Contents/T8 - Analog Playback & Recording.md",
-    "Audio Systems/Main Contents/T2 - Basic Electronics.md",
-    "Audio Systems/TheoryContents/AES T2 - Basic Electronics.pdf",
-    "Audio Systems/Subcontents/Special Applications.md",
-    "T5 - Audio Transmission and Impedance Matching-1797411925903.webp",
-    "Audio Systems/Subcontents/Connection Setups - Balanced and Unbalanced.md",
-    "T4 - Sound Playback and Loudspeakers-1797381704475.webp",
-    "T4 - Sound Playback and Loudspeakers-1797381689948.webp",
-    "T4 - Sound Playback and Loudspeakers-1797381679850.webp",
-    "T4 - Sound Playback and Loudspeakers-1797381661809.webp",
-    "T4 - Sound Playback and Loudspeakers-1797381634105.webp",
+    "WrittenNotes/FormulasPractice.md",
+    "WrittenNotes/T4 - Speaker Notes.md",
+    "WrittenNotes",
+    "TheoryContents/AES_T5 - Audio Transmission and Impedance Matchin.pdf",
+    "TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
+    "TheoryContents/AES_T3_Sound_Capturing_and_Microphones_26-27.pdf",
+    "TheoryContents/AES_T3_Electroacoustic_analogies_26-27.pdf",
+    "TheoryContents/AES_T1_Sound_and_Acoustics_26-27.pdf",
+    "TheoryContents/AES_T0_Basic_Concepts_26-27.pdf",
+    "TheoryContents/AES_Presentation_2026-27.pdf",
+    "TheoryContents/AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering.pdf",
+    "TheoryContents/AES_Overview-26-27.pdf",
+    "Formal info.md",
     "T4 - Sound Playback and Loudspeakers-1797381617565.webp",
     "T4 - Sound Playback and Loudspeakers-1797381605052.webp",
+    "T4 - Sound Playback and Loudspeakers-1797166207908.webp",
+    "T0-1797180161401.webp",
+    "Chat Exam.md",
+    "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
+    "Audio Systems/WrittenNotes/T4 - Speaker Notes.md",
+    "Audio Systems/WrittenNotes/FormulasPractice.md",
+    "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
+    "Audio Systems/Media/Pasted Image 20261216191955_811.png",
+    "Audio Systems/Media/Pasted Image 20261216191110_599.png",
+    "Audio Systems/Media/Pasted Image 20261216185615_121.png",
+    "Audio Systems/Media/Pasted Image 20261216184854_973.png",
+    "Audio Systems/Media/Pasted Image 20261216183945_435.png",
+    "Audio Systems/Media/Pasted Image 20261216183657_123.png",
+    "Audio Systems/Exam/Exam 2024-2025.md",
+    "Audio Systems/Main Contents/T4 - Sound Playback and Loudspeakers.md",
+    "Audio Systems/Main Contents/T8 - Analog Playback & Recording.md",
+    "Audio Systems/Formal info.md",
+    "Audio Systems/Main Contents/T7  - Analog processing.md",
+    "Audio & Video Codification Systems/Chat Exam.md",
+    "Audio Systems/Main Contents/T2 - Basic Electronics.md",
+    "Audio Systems/Subcontents/Special Applications.md",
+    "Audio Systems/Subcontents/Connection Setups - Balanced and Unbalanced.md",
     "Audio & Video Codification Systems/Main Contents/Video/T3 - MPEG4, h264 & Broadcasting Standards.md",
     "Audio & Video Codification Systems/Main Contents/Video/T2 - MPEG & MPEG2.md",
     "Audio & Video Codification Systems/Main Contents/Audio/2. Quantization and Entropy Coding.md",
-    "Audio Systems/WrittenNotes/T4 - Speaker Notes.md",
     "Audio & Video Codification Systems/Main Contents/Audio/WrittenNotes/AudioNotes.md",
-    "Audio & Video Codification Systems/Theory Notes/T3 - MPEG4, H264 and Broadcasting Standards (updated 2026).pptx.pdf",
-    "Audio & Video Codification Systems/Theory Notes/T1 - JPEG y JPEG 2000.pdf",
-    "Audio & Video Codification Systems/Theory Notes/T4 - Future in codecs (updated 2026).pptx.pdf",
-    "Audio & Video Codification Systems/Theory Notes/T2 - MPEG y MPEG2.pptx.pdf",
     "Audio & Video Codification Systems/Main Contents/Video/T4 - Future in codecs.md",
-    "Audio & Video Codification Systems/Main Contents/Exam/Audio_and_Video_Coding_Practice_Exam.pdf",
     "Audio & Video Codification Systems/Main Contents/Audio/4. Psychoacoustic Principles.md",
     "Audio & Video Codification Systems/Main Contents/Audio/3. Time Frequency Representations.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md",
-    "Chat Exam.md",
-    "T0-1797180161401.webp",
-    "T4 - Sound Playback and Loudspeakers-1797166207908.webp",
-    "Audio & Video Codification Systems/Main Contents/Audio/5. Audio Coding Standards.md",
-    "Audio & Video Codification Systems/Main Contents/Video/T1 - JPEG and JPEG 2000.md",
-    "Audio & Video Codification Systems/Labs/Lab 3.md",
-    "Audio & Video Codification Systems/Subcontents/Bit-rate ladder.md",
-    "Audio & Video Codification Systems/Main Contents/Video/Video Notes.md",
-    "Audio Systems/Seminars/Redone/Seminar 2.md",
-    "Audio & Video Codification Systems/Main Contents/Video/Seminars/Seminar 2.md",
-    "Audio & Video Codification Systems/Main Contents/Audio/6. Neural Audio Compression.md"
+    "Audio & Video Codification Systems/Main Contents/Audio/1. Introduction to Audio Coding.md"
   ]
 }
