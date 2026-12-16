@@ -105,6 +105,7 @@ Both have **input** and **output** amplification
 
 # Microphone Amplifiers
 
+
 # Power Amplifiers
 ## Damping factor 
 Being *the ratio between loudspeaker load impedance and output (amp) impedance $\frac{Z_{speaker}}{Z_{input}}$*, **it measures the capacity of the amplifier to control and attenuate the movement of the loudspeaker in the mechanical resonance zone**

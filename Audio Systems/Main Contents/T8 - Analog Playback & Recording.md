@@ -120,6 +120,7 @@ Obtained with tapeheads positioned differently
 Spring systems that return the same signal with slight delays
 
 
+
 ## Solutions
 ### EX1 
 a) $L_{1m, 4W} = 96dB$
