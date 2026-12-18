@@ -46,8 +46,7 @@ Depending on the type of filters, we will use one or others
 Changing the Q factor on an analog EQ is specially hard, and not really possible for some
 ```
 # Supressors
-The main parameters are the cutoff frequency (NOT THE GAIN)
-- Extreme high phase distortion
+The main parameter is the **cutoff frequency**
 
 # Symmetrics
 The main parameters are the **center frequency, gain and Q factor**:
@@ -72,6 +71,16 @@ See [[Additional Shelving EQ curves]]
 ```ad-abstract
 All-pass filters are used to apply phase changes
 ```
+
+# Discrete o Continuous Parameters
+*Stepped rotatory switches*
+- Usually in passive filters
+- Can appear in active filters
+- **Different circuit for each step**
+
+*Continuous potentiometer*
+- Possible in active filters
+- Uses variable resistors
 
 ---
 # EQ Types
@@ -127,8 +136,11 @@ We are able to model parametric EQ's with different digital filtering techniques
 
 ---
 # Dynamics
-Dynamics are a dimension in audio processing used to avoid clipping and control loudness
-- **Noise gates**
+Dynamics are a dimension in audio processing used to avoid clipping and control loudness. They're based on a secondary side chain that controls loudness based on parameters
+
+Different kinds of processors include
+- **Compressor** - Limiter
+- **Noise gate** - Expander (Referring to graph on [[#1. Expansion and compression]])
 ```ad-caution
 Expander: Just reduces the volume of stuff under a threshold
 Noise gate: Completely removes the contents under the threshold
@@ -136,19 +148,19 @@ Noise gate: Completely removes the contents under the threshold
 In VSTs, this is controlled by the ratio
 ```
 
-- **Compressor**
-![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=32&rect=364,47,707,196|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.32|400]]![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=32&rect=393,200,710,439|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.32|300]]
+The most famous compressor is the **DRC (Dynamic Range Compressor)
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=32&rect=393,200,710,439|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.32|300]]**
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=32&rect=364,47,707,196|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.32|400]]
 *Dynamic processors* are based in a side-chain signal that defines the gain reduction to apply in the input depending on the parameters
-
-## Dynamic Range
-the margin between the minimum value level (noise) and the maximum value without reaching distortion
 
 ## Dynamic range compressor
 Dynamic Range Compressor (DRC) is an audio signal processing operation that reduces the volume of loud sounds or amplifies quiet sounds, thus reducing or compressing the dynamic range.
-
 Thus, a compressor reduces the dynamic ranges to avoid sudden amplitude jumps
 ![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=33&rect=29,15,681,193|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.33]]
 
+```ad-info
+**Dynamic range** is the margin between the minimum value level (noise) and the maximum value without reaching distortion
+```
 ## Waveshaping
 ![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=34&rect=22,22,694,452|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.34]]
 - **RC** circuits were used as peak detectors
@@ -169,12 +181,16 @@ Thus, a compressor reduces the dynamic ranges to avoid sudden amplitude jumps
 **Approach**: Series or parallel
 
 ## Parameters
-- Treshold (dB): The level at which compression starts to act (any higher level will be reduced)
-- Ratio (dBin, dBout): Controls teh input/output ratio for levels exceeding the threshold level
-- Makeup gain (dB): Controls the output level of the compressor
-- Knee WIdth (dB): Controls the curve at the threshold
-![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=32&rect=393,200,710,439|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.32|300]]
+**Level**
+- **Treshold** (dB): The level at which compression starts to act (any higher level will be reduced)
+- **Ratio** (dBin, dBout): Controls the input/output ratio for levels exceeding the threshold level
+	- Knee softness depends on ratio
+- **Makeup gain** (dB): Controls the output level of the compressor
+- **Knee Width** (dB): Controls the curve at the threshold
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=32&rect=393,200,710,439|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.32|400]]
+	Quiet sounds get amplified and low ones get limited after the knree (or a bit before if smoothed)
 
+**Ballistics**
 - ATTACK: indicates the time it takes for the compressor to kick in once the signal level exceeds the threshold level. The higher the instantaneous response, the higher the compression. Range. 20𝜇s - 100ms 
 - RELEASE: indicates the time it takes to return to the original level, once the signal level is below the threshold. Range: 5ms - 5s
 
@@ -182,21 +198,23 @@ Thus, a compressor reduces the dynamic ranges to avoid sudden amplitude jumps
 ```ad-info
 Input, output, ballistics and Ratio are the most important ones
 ```
+
 ## $dB_{in}$ vs $dB_{out}$ curve
 ![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=41&rect=49,289,696,457|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.41]]
 	Notice that the output's dynamic range is more controlled and consistent for all the different peaks
+
 ![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=42&rect=34,7,710,296|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.42]]
-
-### Expansion and compression
+### 1. Expansion and compression
 ![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=43&rect=47,13,706,303|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.43]]
-
-```ad-important
-A noise gate is a form of **downwards expansion**
-(input below a threshold, clip it down)
-- Standard compression is input above a threshold, clip it up
-```
-
-## Level detector
+	**For compressor purposes, we always do downward compression, as it's the one actually limiting loud signals to a low sound**
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=44&rect=61,9,636,288|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.44]]
+	**For noise gate purposes, we use downward expansion to reduce low volume sounds**
+![[T7  - Analog processing-1797462699056.webp]]
+	**Compressor:** Downward and upward compression
+	**Noise gate**: Just downward expansion
+###  2. Ballistics - Level Detector
+**Fast acting**: Reduces peaks
+**Slow acting**: Keep the transient and punch
 ![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=45&rect=18,7,714,326|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.45]]
 
 ## Compression types
@@ -208,13 +226,41 @@ A noise gate is a form of **downwards expansion**
 ## Digital
 In general, digital compressors are nyquist limited due to the nonlinearity of the process
 
-
 ---
 # Mixing Desks
 - Analog mixer
 - Digital mixer (still uses analog pre amp and a AD converter)
 - Powered analog (mixer with an integrated power amp)
+They can also be mixed with DAW Controllers
 
-They just blend inputs (gain controlled by facers) into a single output
+*Mixing desks essentially take input signal levels to line signal levels*, sending the signals through different outputs through routing
+
+They just blend inputs (gain controlled by faders) into a single output
 ![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=59&rect=66,46,697,447|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.59]]
+![[AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles.pdf#page=60&rect=21,15,715,409|AES T7 - Analog Processing_ Equalizers, Dynamics and Mixing Consoles, p.60]]
 
+## Signal processing
+It might be **internal** (EQ, Dynamic modules) or **External** (external equipment, INSERT connection), but signal processing is always divided in:
+1. **Channel processing** (mono): EQ, dynamics, external INSERTed
+2. **Bus processing** (mono-stereo): Refers to any processing in an output bus (not channels, the output part) (AUX SEND, MATRIX, ...)
+3. **Master processing**: Refers to any *mastering*
+
+```ad-info
+**PFL (Pre Fade Listen)**: Allows the signal to be monitored without routing to the main mixer outputs (Solos the track)
+**AFL (After Fade Listen)**: Soloes the track with all the channel effects
+**Pan Control**: Stereo control
+```
+
+## Specifications
+- Input noise
+- Impedance ($Z_{in}-MIC$, $Z_{in}- LINE$, $Z_{out}<200\Omega$)
+- Distortion
+- Crosstalk
+
+## Patchbay
+Used to connect and route more efficienty
+- Usually involves less cables compared to a single panel
+- **DANTE**
+
+ALL DEVICES HANDLED THROUGH A GRID-LIKE I/O STRUCTURE
+- No need for specific connections, just input ouput for different channels

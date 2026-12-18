@@ -193,6 +193,27 @@ $$A_{V} = \frac{V_{out}}{V_{in}}$$
 
 ## Sensitivity
 **Input sensitivity tells you how much input voltage an amplifier needs to produce its rated output power.**
+- If the input signal is below the sensitivity, the amplifier won't reach the rated power level
+- Not usually involved in calculations, though they could ask about nominal power level only given the input and the sensitivity
+
+```ad-example
+For example, suppose:
+
+- Rated amplifier power = 800 W
+    
+- Input sensitivity = +8 dBu
+    
+- Actual input signal = +4 dBu
+    
+- Amplifier gain is fixed.
+    
+
+The input signal is 4 dB below sensitivity. Therefore, assuming linear operation:
+$\frac{P_{out}}{}$
+$P_{\text{out}}=800\times10^{-4/10}$ 
+
+$\boxed{P_{\text{out}}\approx318.5\,W}$ 
+```
 
 Maximum input voltage indicates the maximum allowed RMS voltage at the input and corresponds with the lowest gain value of the input potentiometer
 In other words, *how much voltage the amplifier can accept at its input without exceeding its input limits*.
@@ -230,12 +251,14 @@ A reduced slew rate (often the same as a bad or slow transient response) might c
 
 ## Harmonic Distortion
 Undesired distortions produced by **amplifier's non linearity**
-![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=46&rect=64,36,666,229|AES T6 - Preamps and Power Amplifiers [2026-27], p.46]]
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=45&rect=19,13,687,197|AES T6 - Preamps and Power Amplifiers [2026-27], p.45]]
 
 ## Intermodulation distortion
 Arising from the undesired sound of frequency components that create **partial harmonics, which are more physically annoying**
+![[AES T6 - Preamps and Power Amplifiers [2026-27].pdf#page=46&rect=64,36,666,229|AES T6 - Preamps and Power Amplifiers [2026-27], p.46]]
 ## Damping factor 
 Being *the ratio between loudspeaker load impedance and output (amp) impedance $\frac{Z_{speaker}}{Z_{input}}$*, **it measures the capacity of the amplifier to control and attenuate the movement of the loudspeaker in the mechanical resonance zone**
+$$DF = \frac{Z_{load_{speaker}}}{Z_{amp_{out}}} = \frac{Z_{L}}{Z_{S}}$$
 
 Taking cable resistance into account:
 $$DF = \frac{Z_{Load}}{Z_{S}+(R_{W}·2)}$$

@@ -1,0 +1,493 @@
+{
+  "main": {
+    "id": "2924a7a3c5311521",
+    "type": "split",
+    "children": [
+      {
+        "id": "6fa0dae91da62d16",
+        "type": "tabs",
+        "dimension": 80.50314465408805,
+        "children": [
+          {
+            "id": "9e2e7407ef89456e",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
+                "page": 49,
+                "left": -234,
+                "top": 153,
+                "zoom": 0.8
+              },
+              "icon": "lucide-file-text",
+              "title": "AES_T4_Sound Playback and Loudspeakers_26-27"
+            }
+          },
+          {
+            "id": "a555b94068194e33",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "T6 - Preamps and power amplifiers"
+            }
+          },
+          {
+            "id": "0fd2ff45b1820241",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/Exam/Files/Exam AES 2023-2024.pdf",
+                "page": 3,
+                "left": -10,
+                "top": 559,
+                "zoom": 1.5049019607843137
+              },
+              "icon": "lucide-file-text",
+              "title": "Exam AES 2023-2024"
+            }
+          },
+          {
+            "id": "a691425c12899e36",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Audio Systems/Exam/Exam 2024-2025.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Exam 2024-2025"
+            }
+          },
+          {
+            "id": "487abf2ef953c25c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Audio Systems/Main Contents/T4 - Sound Playback and Loudspeakers.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "T4 - Sound Playback and Loudspeakers"
+            }
+          },
+          {
+            "id": "57bb3f6927d23271",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Seminar 3 Redone.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Seminar 3 Redone"
+            }
+          },
+          {
+            "id": "f29a9db2a00b2421",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Audio Systems/Seminars/Seminar 3.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Seminar 3"
+            }
+          },
+          {
+            "id": "2cd04fda05ab6365",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Audio Systems/Seminars/Redone/Seminar 4 redone.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Seminar 4 redone"
+            }
+          },
+          {
+            "id": "98c65323b1beb575",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Audio Systems/Seminars/Seminar 4.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Seminar 4"
+            }
+          },
+          {
+            "id": "676e60e2a4eaf701",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Audio Systems/Main Contents/T1 - Sound & Acoustics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "T1 - Sound & Acoustics"
+            }
+          },
+          {
+            "id": "b18066b5fe698488",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Audio Systems/Seminars/Deliverables/Seminar 3 Deliverable.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Seminar 3 Deliverable"
+            }
+          },
+          {
+            "id": "bd8ada3df3c80bc8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Audio Systems/Main Contents/T4 - Sound Playback and Loudspeakers.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "T4 - Sound Playback and Loudspeakers"
+            }
+          },
+          {
+            "id": "a8b26b6bcbd39552",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/Exam/Files/Exam AES 24-25.pdf",
+                "page": 5,
+                "left": -10,
+                "top": 842,
+                "zoom": 1.570469798657718
+              },
+              "icon": "lucide-file-text",
+              "title": "Exam AES 24-25"
+            }
+          },
+          {
+            "id": "7c15f12882787c07",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Audio Systems/Seminars/Deliverables/Seminar 2 Deliverable.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Seminar 2 Deliverable"
+            }
+          },
+          {
+            "id": "b1ecf1b6f1ba7483",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/TheoryContents/AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering.pdf",
+                "page": 62,
+                "left": -446,
+                "top": 251,
+                "zoom": 0.6
+              },
+              "icon": "lucide-file-text",
+              "title": "AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering"
+            }
+          },
+          {
+            "id": "a352014a58d671cd",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Audio Systems/TheoryContents/AES_Overview-26-27.pdf",
+                "page": 10,
+                "left": -3,
+                "top": 495,
+                "zoom": 1.3083333333333336
+              },
+              "icon": "lucide-file-text",
+              "title": "AES_Overview-26-27"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "872383af69fbb505",
+        "type": "split",
+        "dimension": 19.496855345911946,
+        "children": [
+          {
+            "id": "9e6cfc8e89dbb21a",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "05a35dd098dbdda0",
+                "type": "leaf",
+                "state": {
+                  "type": "graph",
+                  "state": {},
+                  "icon": "lucide-git-fork",
+                  "title": "Graph view"
+                }
+              }
+            ]
+          },
+          {
+            "id": "2a3a9b03e956c3fc",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "484af28c8a97d41e",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "Excalidraw/Seminar 3 Redone.md",
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8c93d7e15d3484b9",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea1e1ef5fe1e7b84",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abad818d8a1d64f3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9be0e7dc6f88e8a1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "Sound Playback",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "147558a4ad907292",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 285.5
+  },
+  "right": {
+    "id": "ae0b87abab691d4b",
+    "type": "split",
+    "children": [
+      {
+        "id": "b4ce4f052ec82980",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2c5bf5a8731a9c2f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Advanced Computer Graphics (ACG)/Labs/Lab 2.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "970382a3b474f4fd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Advanced Computer Graphics (ACG)/Labs/Lab 2.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "42f279696ed0e7e7",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "2fffee06cd6a4f84",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e8d7e2b30929e426",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-git:Open Git source control": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "57bb3f6927d23271",
+  "lastOpenFiles": [
+    "Audio Systems/Seminars/Seminar 3.md",
+    "Pasted image 20261218014128.png",
+    "Excalidraw/Seminar 3 Redone.md",
+    "Audio Systems/Main Contents/T4 - Sound Playback and Loudspeakers.md",
+    "T4 - Sound Playback and Loudspeakers-1797554977901.webp",
+    "Audio Systems/Seminars/Redone/Seminar 4 redone.md",
+    "Audio Systems/Seminars/Seminar 4.md",
+    "Audio Systems/Seminars/Deliverables/Seminar 3 Deliverable.md",
+    "Audio Systems/Seminars/Deliverables/Seminar 4 Deliverable.md",
+    "T4 - Sound Playback and Loudspeakers-1797553986418.webp",
+    "Audio Systems/TheoryContents/AES_T4_Sound Playback and Loudspeakers_26-27.pdf",
+    "Audio Systems/Exam/Files/Exam AES 2023-2024.pdf",
+    "Audio Systems/Main Contents/T6 - Preamps and power amplifiers.md",
+    "Audio Systems/Main Contents/T7  - Analog processing.md",
+    "Audio Systems/Main Contents/T1 - Sound & Acoustics.md",
+    "Pasted image 20261218011027.png",
+    "Pasted image 20261218000354.png",
+    "Audio Systems/TheoryContents/AES_T5 - Audio Transmission and Impedance Matchin.pdf",
+    "Audio Systems/Exam/Exam 2024-2025.md",
+    "Audio Systems/Main Contents/T2 - Basic Electronics.md",
+    "Audio Systems/Main Contents/T5 - Audio Transmission and Impedance Matching.md",
+    "Pasted image 20261217233555.png",
+    "Pasted image 20261217233544.png",
+    "Audio Systems/TheoryContents/AES T6 - Preamps and Power Amplifiers [2026-27].pdf",
+    "Audio Systems/Main Contents/T8 - Analog Playback & Recording.md",
+    "Pasted image 20261217224732.png",
+    "Audio Systems/Exam/Exam 2023-2024.md",
+    "Pasted image 20261217203551.png",
+    "Audio Systems/TheoryContents/AES T8 - Analog Playback Recording_ Audio Tape Recorder, Vinyl Player, Mastering and Audio Metering.pdf",
+    "Pasted image 20261217201329.png",
+    "Audio Systems/Exam/OverviewExams.md",
+    "Audio Systems/TheoryContents/AES_Overview-26-27.pdf",
+    "Audio Systems/Main Contents/Questions.md",
+    "Audio Systems/Main Contents/T0.md",
+    "Audio Systems/TheoryContents/AES_T1_Sound_and_Acoustics_26-27.pdf",
+    "Audio Systems/Subcontents/AC biasing for record head.md",
+    "Audio Systems/Main Contents/T3 - Sound and Capturing microphones.md",
+    "Audio Systems/Main Contents/REW Notes.md",
+    "Audio Systems/TheoryContents/AES_T3_Sound_Capturing_and_Microphones_26-27.pdf",
+    "Audio Systems/TheoryContents/AES_T3_Electroacoustic_analogies_26-27.pdf",
+    "Audio Systems/TheoryContents/AES_Presentation_2026-27.pdf",
+    "Audio Systems/WrittenNotes/T7 Notes.md",
+    "Audio Systems/Seminars/Deliverables/Seminar 2 Deliverable.md",
+    "Audio & Video Codification Systems/Chat Exam.md",
+    "WrittenNotes/FormulasPractice.md"
+  ]
+}

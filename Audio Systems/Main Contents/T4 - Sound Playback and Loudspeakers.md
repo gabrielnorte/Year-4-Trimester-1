@@ -135,11 +135,11 @@ Above the baffle step ($\lambda/2$), diffraction might generate 6dB boosts, whic
 ```
 # Specifications
 ![[T4 - Sound Playback and Loudspeakers-1793642817561.webp]]
-## Sensitivity
+## Sensitivity (dB SPL)
 For speakers:
 - Measured at 1 m
 - 1 KHZ
-- 1W
+- 1W (for mics it was pressure)
 
 The resulting SPL is the sensitivity, though it's still important to differentiate **vertical and horizontal sensitivity** - LIKE THE CARDIOD SHAPE IN MICROPHONES
 - Rotating the speaker will yield different responses, just like when rotating the microphone
@@ -172,6 +172,11 @@ They are both circuits, but one uses passive components and the other active one
 ![[T4 - Sound Playback and Loudspeakers-1793643675804.webp]]
 	Due to the high amount of impedance components on the passive circuits, there's a lot of power consumption
 
+# Speaker efficiency / performance
+$$n[\%] = \frac{P_{acus}}{P_{elec}}$$
+- Obtain $P_{elec}$ from W delivered to speaker
+- $P_{acus}$ from sensitivity (Obtain W from SWL)
+![[T4 - Sound Playback and Loudspeakers-1797554977901.webp]]
 # Driver Alignment
 ![[AES_T4_Sound Playback and Loudspeakers_26-27.pdf#page=34&rect=53,59,670,446|AES_T4_Sound Playback and Loudspeakers_26-27, p.34]]
 ## Subwoofer alignment
@@ -193,13 +198,13 @@ A good balance is series-parallel, as it avoids the issue of extremely high curr
 
 For speakers:
 - **Series**: Sum of impendances
-- **Parallel**: $\frac{\text{Sum of Impedances}}{\text{nº speakers}}$
+- **Parallel**: $\frac{\text{Impedance (not sum)}}{\text{nº speakers}}$
 Parallel connections end up being less costly in terms of impedance, even with many speakers
 - Thus we can obtain more $W$ while the $V$ is kept constant
 - $I$ is increased to compensate and verify $W = VI$
 	- THIS CAN BURN THOUGH (HIGH CURRENT)
 	- Abusing parallel speakers might create **way too much current, which is a problem**
-
+![[T4 - Sound Playback and Loudspeakers-1797506933690.webp]]
 ---
 # Impedance
 In the context of loudspeakers, impedance indicates how much the driver opposes the **electrical current** from the amplifier. Because the driver is an electromechanical device, the **mechanical motion** of the cone generates a reverse voltage that directly alters this electrical impedance across different frequencies.

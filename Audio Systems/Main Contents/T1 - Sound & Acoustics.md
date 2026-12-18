@@ -108,6 +108,7 @@ On reaper, using a [[#Goniometer / Vectorscope]] helps visualizing different sin
 
 ## Phase and correlation
 **Correlated signals**: In-phase, Opposite-phase, any constant phase
+- ASSUME SPEAKERS IN A CLUSTER 
 **Uncorrelated**: Different signals with or without different phase
 ![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=12&rect=7,9,708,197|AES_T1_Sound_and_Acoustics_26-27, p.12]]
 
@@ -115,6 +116,15 @@ On a multiple speaker setup, the delay $t_{2}-t_{1}$ between each sound arriving
 $$\Delta t=t_{2}-t_{1} = \frac{{d_{2}-d_{1}}}{c}$$
 	With $d_{i}$ as the distance from microphone to speaker $i$
 
+## Frequency cancellation
+We note that for a specific $\lambda$, the distance at which interferences happen is:
+$$d = \frac{\lambda n}{2}\begin{cases}
+\text{Constructive int. when } n= 0, 2, 4, \dots \\
+\text{Destructive int. when } n= 1, 2, 3, \dots
+\end{cases}$$
+
+With a known distance between sources we can obtain $\lambda$ and its equivalent frequency through
+$$\lambda = \frac{c}{f}$$
 # Comb filter
 Slightly delaying the same signal we can essentially filter the signal due to phase cancellations
 ![[AES_T1_Sound_and_Acoustics_26-27.pdf#page=14&rect=75,32,643,432|AES_T1_Sound_and_Acoustics_26-27, p.14]]
@@ -139,7 +149,10 @@ Other effects:
 ```ad-tldr
 title: Why echo happens past a threshold
 Even though delaying the signal just a bit can be considered echo, some of these echoes will still cancel some frequencies, leading to comb filtering rather than the Hass effect.
-With a delay of $50 ms = 0.05 s$ (which would be cancelling all frequencies with double the frequency $f = \frac{1}{0.05} = 20 Hz$, that is, $40 Hz$), which is already unhearable. Thus, past this delay, all the frequencies that get cancelled will be below 40 Hz, so instead of a cancellation, comb filtering effect, we would get a Hass effect
+With a delay of $50 ms = 0.05 s$, we would be cancelling all frequencies with a period double the delay ($0.05·2 = 0.1$), therefore, the first frequency being cancelled will be $1/0.1 = 10Hz$, which can't be heard.
+
+Higher frequency cancellations won't be fully destructive, and it all follows fro the comb filter formula
+$$f_{dip} = \frac{(2n+1)}{2\Delta t_{delay}}$$
 ```
 
 # ElectroAcoustic duality
@@ -167,6 +180,7 @@ $$V_{rms} = \frac{V_{peak}}{\sqrt{ 2 }}$$
 $$\text{Crest factor} = \frac{V_{p}}{V_{rms}}$$
 
 The factor $\sqrt{ 2 }$ applies for sinusoids, other waves use different values
+- The crest factor of a sinusoid is always $\sqrt{ 2 }$ since $V_{p} = \sqrt{ 2 }V_{rms}$
 ```ad-info
 Usually, all measures, even if not specified will be $V_{rms}$
 ```

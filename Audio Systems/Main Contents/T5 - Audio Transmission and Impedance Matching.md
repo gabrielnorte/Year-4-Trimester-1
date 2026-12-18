@@ -70,7 +70,7 @@ Without twisted pairs, nearby conductors can cross-talk and create interferences
 - Keep under 6.1 m (20 feet)
 **Balanced cables** (XLR, TRS)
 - Counteract interference
-- Can run much longer without signal loss
+- Can run much longer without signal loss (double the voltage)
 - Usually good under 30.5 m (100 ft)
 - ==🟢Can provide phantom power==
 **Speaker cables**: The length can play a role, especially regarding resistance. Resistance increases with cable length and reduces with cable width ($R = \frac{KL}{d^2}$). This is why it’s essential to choose thicker gauge cables for longer runs, to balance the resistance and avoiding making it too high. No interference issues for the voltage range in loudspeaker signals.
@@ -91,6 +91,8 @@ A single TRS cable can carry stereo information, as it is formed by 2 TS cables
 - Each TS cable carries mono information from each channel
 - Each TS is separated from each other
 - All mixed into a single TRS cable, creating TS1-TRS and TS2-TRS connections
+  
+On mono audio though, the audio just goes through a transformer that creates the same signal but for positive and negative. **A single TS can't carry stereo**
   
 https://www.instagram.com/reel/DEs_3u2gh0_/?igsh=MWxjenFiaWI2Y21kdQ%3D%3D
 ```
@@ -211,24 +213,28 @@ Impedance bridging means connecting a source to a load whose input impedance is 
 ![[AES_T5 - Audio Transmission and Impedance Matchin.pdf#page=43&rect=52,1,682,427|AES_T5 - Audio Transmission and Impedance Matchin, p.43]]
 	Maximum **voltage** transfer with lowest insertion loss ($V_{out}\gg V_{in}$)
 
-Used in vintage systems
+Used in modern systems
 ## Impedance Matching (Power Bridging)
 $Z_{L} =Z_{S}, DF = \frac{Z_{L}}{Z_{S}} = 1$
 - Maximum **power** transfer ($P$ is maximum when $R_{l}$ is small while the circuit is balanced, thus $Z_{L} = Z_{S})$
 - 6dB insertion loss (half voltage at each resistor)
 
-Used in modern systems
+Used in vintage systems
 
 ```ad-info
 #### Insertion Loss vs Signal Loss
 ![[AES_T5 - Audio Transmission and Impedance Matchin.pdf#page=46&rect=70,21,706,277|AES_T5 - Audio Transmission and Impedance Matchin, p.46]]
 $IL = -SL$, but Signal Loss is used to estimate gain factors
 ```
-
+![[T5 - Audio Transmission and Impedance Matching-1797509639891.webp]]
 ## Impedance in the signal path
 ![[AES_T5 - Audio Transmission and Impedance Matchin.pdf#page=49&rect=14,51,712,426|AES_T5 - Audio Transmission and Impedance Matchin, p.49]]
 CHECK FULL EXERCISE ABOUT THIS HERE https://drive.google.com/file/d/1T8F7swNcu2vlUHL-mqX9W8d285lxebXx/view
 
+```ad-important
+The load impedance between equipment is the input impedance of the next component.$Z_S$ on the other hand, is the output impedance of the previous component.
+THIS IS WHY ON THE GRAPH ABOVE, THE OUTPUT IMPEDANCE IS ALWAYS SMALLER THAN THE INPUT IMPEDACE OF THE NEXT COMPONENT, for impedance bridging, to maximize voltage transfer
+```
 # Impedance in Headphones 
 Since the headphones are the output, we see that it's a clear case of bridging, were we want to maximize the power within the device's limits. In this case, the decrease in $V$ is small given the impedance bridging setup, and $P$ increases as $R_{L}$ decreases. *The lower the impedance the higher the volume*
 
